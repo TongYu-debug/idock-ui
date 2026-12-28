@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="zh-CN" data-du-theme="light" theme-mode="light" class="env-electron" electron-mode="true">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; connect-src 'self'; base-uri 'none'; object-src 'none'; frame-src 'none'"
+    />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>idock · 设计系统</title>
+    <link rel="stylesheet" href="../ui/idock-ui.css" />
+    <link rel="stylesheet" href="client-layout.css" />
+    <link rel="stylesheet" href="client-route.css" />
+    <link rel="stylesheet" href="device.css" />
+    <link rel="stylesheet" href="inspector.css" />
+    <link rel="stylesheet" href="guide.css" />
+    <script src="../ui/idock-ui.global.js"></script>
+    <script src="../ui/vue/idock-ui.vue.js"></script>
+    <script src="../ui/react/idock-ui.react.js"></script>
+    <script defer src="client-flip.js"></script>
+    <script defer src="client-transition.js"></script>
+    <script defer src="home.js"></script>
+    <script defer src="examples.js"></script>
+    <script defer src="vendor/marked.umd.js"></script>
+    <script defer src="vendor/purify.min.js"></script>
+    <script defer src="guide.js"></script>
+    <script defer src="inspector.js"></script>
+  </head>
+  <body data-page="devices">
+    <div class="device-detail-layout__background" data-v-817818d1 aria-hidden="true">
+      <div class="device-detail-layout__sidebar-background" data-v-817818d1></div>
+      <div class="device-detail-layout__workspace-background" data-v-817818d1></div>
+    </div>
+    <header class="app-header" data-v-c66c9cd5>
+      <div class="app-header__left" data-v-c66c9cd5>
+        <du-action-icon
+          id="back"
+          glow-mode="follow"
+          class="header-back-button"
+          name="icon-arrow_left_linear"
+          label="返回"
+          title="返回"
+        ></du-action-icon>
+        <h1 class="app-header__title" data-v-c66c9cd5>主题设置</h1>
+        <du-segmented-button
+          id="logo"
+          class="brand app-header__action-group app-header__logo-group"
+          data-v-c66c9cd5
+          value=""
+          layout="hug"
+          marker="hidden"
+          glow-mode="follow"
+          container-glow-mode="segmented-topbar"
+          container-glow-flow="item"
+          selectable="false"
+        >
+          <span value="logo" class="header-logo-action" data-v-5f65d114 aria-label="idock 设备示例">
+            <du-icon name="icon-idock-mark" size="24" decorative></du-icon>
+            <span class="idock-wordmark">idock</span>
+          </span>
+        </du-segmented-button>
+        <du-segmented-button
+          id="nav"
+          class="app-header__action-group app-header__primary-group"
+          data-v-c66c9cd5
+          value=""
+          layout="hug"
+          marker="hidden"
+          glow-mode="follow"
+          container-glow-mode="segmented-topbar"
+          container-glow-flow="item"
+          selectable="false"
+        >
+          <span value="devices"
+            ><du-icon name="icon-device_linear" size="20" decorative></du-icon><span>设备示例</span></span
+          >
+          <span value="components"
+            ><du-icon name="icon-grid_linear" size="20" decorative></du-icon><span>组件库</span></span
+          >
+          <span value="icons"
+            ><du-icon name="icon-lighting_linear" size="20" decorative></du-icon><span>图标</span></span
+          >
+          <span value="tokens"
+            ><du-icon name="icon-a-commonsettings_linear" size="20" decorative></du-icon
+            ><span>样式变量</span></span
+          >
+          <span value="guide"
+            ><du-icon name="icon-manual_linear" size="20" decorative></du-icon><span>设计规范</span></span
+          >
+        </du-segmented-button>
+      </div>
+      <div class="app-header__right" data-v-c66c9cd5>
+        <du-segmented-button
+          id="utility"
+          class="app-header__action-group app-header__utility-group"
+          data-v-c66c9cd5
+          value=""
+          layout="hug"
+          marker="hidden"
+          glow-mode="follow"
+          container-glow-mode="segmented-topbar"
+          container-glow-flow="item"
+          item-min-width="0"
+          selectable="false"
+        >
+          <span
+            value="theme"
+            class="app-header__utility-action header-theme-action"
+            data-v-c66c9cd5
+            data-v-0673ea97
+            aria-label="切换主题"
+          >
+            <du-coachmark
+              id="theme"
+              placement="bottom-center"
+              trigger="hover"
+              hide-arrow
+              tone="light"
+              offset="8"
+              content="主题设置"
+            >
+              <du-icon name="icon-resurfacing_linear" size="20" decorative></du-icon>
+            </du-coachmark>
+          </span>
+        </du-segmented-button>
+        <div class="desktop-window-controls" data-v-e0d28913>
+          <du-coachmark
+            placement="bottom-center"
+            trigger="hover"
+            tone="light"
+            offset="8"
+            content="最小化"
+            hide-arrow
+          >
+            <du-action-icon
+              name="icon-minus_linear"
+              glow-mode="follow"
+              id="minimize"
+              label="最小化"
+            ></du-action-icon>
+          </du-coachmark>
+          <du-coachmark
+            placement="bottom-center"
+            trigger="hover"
+            tone="light"
+            offset="8"
+            content="最大化"
+            hide-arrow
+          >
+            <du-action-icon
+              name="icon-maximize_linear"
+              glow-mode="follow"
+              id="maximize"
+              label="最大化"
+            ></du-action-icon>
+          </du-coachmark>
+          <du-coachmark
+            placement="bottom-center"
+            trigger="hover"
+            tone="light"
+            offset="8"
+            content="关闭"
+            hide-arrow
+          >
+            <du-action-icon
+              name="icon-close_linear"
+              glow-mode="follow"
+              id="close"
+              label="关闭"
+            ></du-action-icon>
+          </du-coachmark>
+        </div>
+      </div>
+    </header>
+    <div id="workspace">
+      <main id="view"></main>
+    </div>
+  </body>
+</html>

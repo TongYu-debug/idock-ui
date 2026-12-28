@@ -1,0 +1,3394 @@
+{
+  "brand": "idock",
+  "version": "1.0.0",
+  "components": [
+    {
+      "name": "Icon",
+      "tag": "du-icon",
+      "className": "DuIcon",
+      "props": [
+        {
+          "vue": "name",
+          "js": "name",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "symbol",
+          "js": "symbol",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "size",
+          "js": "size",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "color",
+          "js": "color",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "label",
+          "js": "label",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "decorative",
+          "js": "decorative",
+          "clearOnUndefined": false
+        }
+      ],
+      "events": [],
+      "vueDefaultPassive": false,
+      "reactEvents": {},
+      "lines": {
+        "style": 1583,
+        "component": 1597,
+        "render": 1637,
+        "vue": 118,
+        "react": 139
+      }
+    },
+    {
+      "name": "LoadingIcon",
+      "tag": "du-loading-icon",
+      "className": "DuLoadingIcon",
+      "props": [
+        {
+          "vue": "size",
+          "js": "size",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "label",
+          "js": "label",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "variant",
+          "js": "variant",
+          "clearOnUndefined": false
+        }
+      ],
+      "events": [],
+      "vueDefaultPassive": false,
+      "reactEvents": {},
+      "lines": {
+        "style": 1689,
+        "component": 1752,
+        "render": 1762,
+        "vue": 133,
+        "react": 149
+      }
+    },
+    {
+      "name": "ToastIcon",
+      "tag": "du-toast-icon",
+      "className": "DuToastIcon",
+      "props": [
+        {
+          "vue": "type",
+          "js": "type",
+          "clearOnUndefined": false
+        }
+      ],
+      "events": [],
+      "vueDefaultPassive": false,
+      "reactEvents": {},
+      "lines": {
+        "style": 1786,
+        "component": 1828,
+        "render": 1839,
+        "vue": 145,
+        "react": 159
+      }
+    },
+    {
+      "name": "Switch",
+      "tag": "du-switch",
+      "className": "DuSwitch",
+      "props": [
+        {
+          "vue": "testId",
+          "js": "testId",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "name",
+          "js": "name",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "checked",
+          "js": "checked",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "disabled",
+          "js": "disabled",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "readonly",
+          "js": "readOnly",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "loading",
+          "js": "loading",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "passive",
+          "js": "passive",
+          "clearOnUndefined": false
+        }
+      ],
+      "events": [
+        "change",
+        "update:checked"
+      ],
+      "vueDefaultPassive": true,
+      "reactEvents": {
+        "onChange": "change",
+        "onUpdateChecked": "update:checked"
+      },
+      "lines": {
+        "style": 1963,
+        "component": 2102,
+        "render": 2136,
+        "vue": 153,
+        "react": 171
+      }
+    },
+    {
+      "name": "Checkbox",
+      "tag": "du-checkbox",
+      "className": "DuCheckbox",
+      "props": [
+        {
+          "vue": "testId",
+          "js": "testId",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "name",
+          "js": "name",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "checked",
+          "js": "checked",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "indeterminate",
+          "js": "indeterminate",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "disabled",
+          "js": "disabled",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "readonly",
+          "js": "readOnly",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "value",
+          "js": "value",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "passive",
+          "js": "passive",
+          "clearOnUndefined": false
+        }
+      ],
+      "events": [
+        "change",
+        "update:checked",
+        "update:indeterminate"
+      ],
+      "vueDefaultPassive": true,
+      "reactEvents": {
+        "onChange": "change",
+        "onUpdateChecked": "update:checked",
+        "onUpdateIndeterminate": "update:indeterminate"
+      },
+      "lines": {
+        "style": 5188,
+        "component": 5342,
+        "render": 5396,
+        "vue": 169,
+        "react": 184
+      }
+    },
+    {
+      "name": "Layout",
+      "tag": "du-layout",
+      "className": "DuLayout",
+      "props": [
+        {
+          "vue": "width",
+          "js": "width",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "minWidth",
+          "js": "minWidth",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "maxWidth",
+          "js": "maxWidth",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "height",
+          "js": "height",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "minHeight",
+          "js": "minHeight",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "maxHeight",
+          "js": "maxHeight",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "gap",
+          "js": "gap",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "textOverflow",
+          "js": "textOverflow",
+          "clearOnUndefined": true
+        },
+        {
+          "vue": "overflowHelpInfo",
+          "js": "overflowHelpInfo",
+          "clearOnUndefined": true
+        },
+        {
+          "vue": "lines",
+          "js": "lines",
+          "clearOnUndefined": true
+        },
+        {
+          "vue": "overflow",
+          "js": "overflow",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "disabled",
+          "js": "disabled",
+          "clearOnUndefined": false
+        }
+      ],
+      "events": [],
+      "vueDefaultPassive": false,
+      "reactEvents": {},
+      "lines": {
+        "style": 4787,
+        "component": 4892,
+        "render": 5156,
+        "vue": 186,
+        "react": 199
+      }
+    },
+    {
+      "name": "ScrollArea",
+      "tag": "du-scroll-area",
+      "className": "DuScrollArea",
+      "props": [
+        {
+          "vue": "autohide",
+          "js": "autohide",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "hideDelay",
+          "js": "hideDelay",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "scrollbarPadding",
+          "js": "scrollbarPadding",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "disabled",
+          "js": "disabled",
+          "clearOnUndefined": false
+        }
+      ],
+      "events": [
+        "scroll"
+      ],
+      "vueDefaultPassive": false,
+      "reactEvents": {
+        "onScroll": "scroll"
+      },
+      "lines": {
+        "style": 5481,
+        "component": 5576,
+        "render": 5919,
+        "vue": 207,
+        "react": 209
+      }
+    },
+    {
+      "name": "ScrollLrc",
+      "tag": "du-scroll-lrc",
+      "className": "DuScrollLrc",
+      "props": [
+        {
+          "vue": "stepRatio",
+          "js": "stepRatio",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "threshold",
+          "js": "threshold",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "showArrows",
+          "js": "showArrows",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "trigger",
+          "js": "trigger",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "hoverInterval",
+          "js": "hoverInterval",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "disabled",
+          "js": "disabled",
+          "clearOnUndefined": false
+        }
+      ],
+      "events": [
+        "scroll"
+      ],
+      "vueDefaultPassive": false,
+      "reactEvents": {
+        "onScroll": "scroll"
+      },
+      "lines": {
+        "style": 5979,
+        "component": 6127,
+        "render": 6323,
+        "vue": 220,
+        "react": 219
+      }
+    },
+    {
+      "name": "FloatingPanel",
+      "tag": "du-floating-panel",
+      "className": "DuFloatingPanel",
+      "props": [
+        {
+          "vue": "open",
+          "js": "open",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "parent",
+          "js": "parent",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "zIndex",
+          "js": "zIndex",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "renderAt",
+          "js": "renderAt",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "appear",
+          "js": "appear",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "description",
+          "js": "description",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "scrollable",
+          "js": "scrollable",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "disabled",
+          "js": "disabled",
+          "clearOnUndefined": false
+        }
+      ],
+      "events": [],
+      "vueDefaultPassive": false,
+      "reactEvents": {},
+      "lines": {
+        "style": 6404,
+        "component": 6616,
+        "render": 6815,
+        "vue": 235,
+        "react": 229
+      }
+    },
+    {
+      "name": "PopperMutuallyExclusive",
+      "tag": "du-popper-mutually-exclusive",
+      "className": "DuPopperMutuallyExclusive",
+      "props": [],
+      "events": [],
+      "vueDefaultPassive": false,
+      "reactEvents": {},
+      "lines": {
+        "style": 6881,
+        "component": 6886,
+        "render": 6920,
+        "vue": 252,
+        "react": 239
+      }
+    },
+    {
+      "name": "Overlay",
+      "tag": "du-overlay",
+      "className": "DuOverlay",
+      "props": [
+        {
+          "vue": "blurEnabled",
+          "js": "blurEnabled",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "open",
+          "js": "open",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "appear",
+          "js": "appear",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "closing",
+          "js": "closing",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "disabled",
+          "js": "disabled",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "renderAt",
+          "js": "renderAt",
+          "clearOnUndefined": false
+        }
+      ],
+      "events": [],
+      "vueDefaultPassive": false,
+      "reactEvents": {},
+      "lines": {
+        "style": 6950,
+        "component": 7159,
+        "render": 7379,
+        "vue": 260,
+        "react": 249
+      }
+    },
+    {
+      "name": "Popup",
+      "tag": "du-popup",
+      "className": "DuPopup",
+      "props": [
+        {
+          "vue": "blurEnabled",
+          "js": "blurEnabled",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "testIds",
+          "js": "testIds",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "open",
+          "js": "open",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "appear",
+          "js": "appear",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "size",
+          "js": "size",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "popupTitle",
+          "js": "popupTitle",
+          "clearOnUndefined": true
+        },
+        {
+          "vue": "title",
+          "js": "title",
+          "clearOnUndefined": true
+        },
+        {
+          "vue": "closeable",
+          "js": "closeable",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "closeOnOverlay",
+          "js": "closeOnOverlay",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "parent",
+          "js": "parent",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "zIndex",
+          "js": "zIndex",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "renderAt",
+          "js": "renderAt",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "scrollable",
+          "js": "scrollable",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "passive",
+          "js": "passive",
+          "clearOnUndefined": false
+        }
+      ],
+      "events": [
+        "open-change",
+        "update:open",
+        "close",
+        "close-end"
+      ],
+      "vueDefaultPassive": true,
+      "reactEvents": {
+        "onOpenChange": "open-change",
+        "onUpdateOpen": "update:open",
+        "onClose": "close",
+        "onCloseEnd": "close-end"
+      },
+      "lines": {
+        "style": 7414,
+        "component": 7694,
+        "render": 7968,
+        "vue": 275,
+        "react": 263
+      }
+    },
+    {
+      "name": "PopupPanel",
+      "tag": "du-popup-panel",
+      "className": "DuPopupPanel",
+      "props": [
+        {
+          "vue": "blurEnabled",
+          "js": "blurEnabled",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "testIds",
+          "js": "testIds",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "open",
+          "js": "open",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "appear",
+          "js": "appear",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "placement",
+          "js": "placement",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "width",
+          "js": "width",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "height",
+          "js": "height",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "background",
+          "js": "background",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "parent",
+          "js": "parent",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "zIndex",
+          "js": "zIndex",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "renderAt",
+          "js": "renderAt",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "passive",
+          "js": "passive",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "firmwareResult",
+          "js": "firmwareResult",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "firmwareUpgradeInfo",
+          "js": "firmwareUpgradeInfo",
+          "clearOnUndefined": false
+        }
+      ],
+      "events": [
+        "open-change",
+        "update:open",
+        "close",
+        "close-end"
+      ],
+      "vueDefaultPassive": true,
+      "reactEvents": {
+        "onOpenChange": "open-change",
+        "onUpdateOpen": "update:open",
+        "onClose": "close",
+        "onCloseEnd": "close-end"
+      },
+      "lines": {
+        "style": 8427,
+        "component": 8626,
+        "render": 8732,
+        "vue": 298,
+        "react": 284
+      }
+    },
+    {
+      "name": "Card",
+      "tag": "du-card",
+      "className": "DuCard",
+      "props": [
+        {
+          "vue": "cardTitle",
+          "js": "cardTitle",
+          "clearOnUndefined": true
+        },
+        {
+          "vue": "title",
+          "js": "title",
+          "clearOnUndefined": true
+        },
+        {
+          "vue": "description",
+          "js": "description",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "heading",
+          "js": "heading",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "layout",
+          "js": "layout",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "plain",
+          "js": "plain",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "scrollable",
+          "js": "scrollable",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "disabled",
+          "js": "disabled",
+          "clearOnUndefined": false
+        }
+      ],
+      "events": [],
+      "vueDefaultPassive": false,
+      "reactEvents": {},
+      "lines": {
+        "style": 8778,
+        "component": 9027,
+        "render": 9129,
+        "vue": 321,
+        "react": 301
+      }
+    },
+    {
+      "name": "CardGroup",
+      "tag": "du-card-group",
+      "className": "DuCardGroup",
+      "props": [
+        {
+          "vue": "disabled",
+          "js": "disabled",
+          "clearOnUndefined": false
+        }
+      ],
+      "events": [],
+      "vueDefaultPassive": false,
+      "reactEvents": {},
+      "lines": {
+        "style": 9163,
+        "component": 9244,
+        "render": 9265,
+        "vue": 338,
+        "react": 311
+      }
+    },
+    {
+      "name": "GlowEffect",
+      "tag": "du-glow-effect",
+      "className": "DuGlowEffect",
+      "props": [
+        {
+          "vue": "delegate",
+          "js": "delegate",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "portalTarget",
+          "js": "portalTarget",
+          "clearOnUndefined": true
+        },
+        {
+          "vue": "mode",
+          "js": "mode",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "themeAware",
+          "js": "themeAware",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "color",
+          "js": "color",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "disabled",
+          "js": "disabled",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "zIndex",
+          "js": "zIndex",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "disableEvent",
+          "js": "disableEvent",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "eventTarget",
+          "js": "eventTarget",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "glowShapeFollower",
+          "js": "glowShapeFollower",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "clipShapeFollower",
+          "js": "clipShapeFollower",
+          "clearOnUndefined": false
+        }
+      ],
+      "events": [],
+      "vueDefaultPassive": false,
+      "reactEvents": {},
+      "lines": {
+        "style": 9624,
+        "component": 9677,
+        "render": 10328,
+        "vue": 346,
+        "react": 321
+      }
+    },
+    {
+      "name": "CapsuleLayout",
+      "tag": "du-capsule-layout",
+      "className": "DuCapsuleLayout",
+      "props": [
+        {
+          "vue": "glowMode",
+          "js": "glowMode",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "delegate",
+          "js": "delegate",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "glowEffectPortalTarget",
+          "js": "glowEffectPortalTarget",
+          "clearOnUndefined": true
+        },
+        {
+          "vue": "type",
+          "js": "type",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "hoverGlow",
+          "js": "hoverGlow",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "glowEffectZIndex",
+          "js": "glowEffectZIndex",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "disabled",
+          "js": "disabled",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "block",
+          "js": "block",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "dragOver",
+          "js": "dragOver",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "helpInfo",
+          "js": "helpInfo",
+          "clearOnUndefined": false
+        }
+      ],
+      "events": [
+        "drop"
+      ],
+      "vueDefaultPassive": false,
+      "reactEvents": {
+        "onDrop": "drop"
+      },
+      "lines": {
+        "style": 10450,
+        "component": 10594,
+        "render": 10679,
+        "vue": 366,
+        "react": 331
+      }
+    },
+    {
+      "name": "CapsuleChoice",
+      "tag": "du-capsule-choice",
+      "className": "DuCapsuleChoice",
+      "props": [
+        {
+          "vue": "glowMode",
+          "js": "glowMode",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "delegate",
+          "js": "delegate",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "glowEffectPortalTarget",
+          "js": "glowEffectPortalTarget",
+          "clearOnUndefined": true
+        },
+        {
+          "vue": "testId",
+          "js": "testId",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "choiceTitle",
+          "js": "choiceTitle",
+          "clearOnUndefined": true
+        },
+        {
+          "vue": "title",
+          "js": "title",
+          "clearOnUndefined": true
+        },
+        {
+          "vue": "icon",
+          "js": "icon",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "activeIcon",
+          "js": "activeIcon",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "active",
+          "js": "active",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "type",
+          "js": "type",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "hoverGlow",
+          "js": "hoverGlow",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "disabled",
+          "js": "disabled",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "helpInfo",
+          "js": "helpInfo",
+          "clearOnUndefined": false
+        }
+      ],
+      "events": [
+        "click"
+      ],
+      "vueDefaultPassive": false,
+      "reactEvents": {
+        "onClick": "click"
+      },
+      "lines": {
+        "style": 10741,
+        "component": 10793,
+        "render": 10839,
+        "vue": 385,
+        "react": 341
+      }
+    },
+    {
+      "name": "CapsuleButton",
+      "tag": "du-capsule-button",
+      "className": "DuCapsuleButton",
+      "props": [
+        {
+          "vue": "glowMode",
+          "js": "glowMode",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "delegate",
+          "js": "delegate",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "glowEffectPortalTarget",
+          "js": "glowEffectPortalTarget",
+          "clearOnUndefined": true
+        },
+        {
+          "vue": "buttonTitle",
+          "js": "buttonTitle",
+          "clearOnUndefined": true
+        },
+        {
+          "vue": "title",
+          "js": "title",
+          "clearOnUndefined": true
+        },
+        {
+          "vue": "icon",
+          "js": "icon",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "hoverGlow",
+          "js": "hoverGlow",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "disabled",
+          "js": "disabled",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "block",
+          "js": "block",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "helpInfo",
+          "js": "helpInfo",
+          "clearOnUndefined": false
+        }
+      ],
+      "events": [
+        "click"
+      ],
+      "vueDefaultPassive": false,
+      "reactEvents": {
+        "onClick": "click"
+      },
+      "lines": {
+        "style": 10923,
+        "component": 10973,
+        "render": 11004,
+        "vue": 407,
+        "react": 351
+      }
+    },
+    {
+      "name": "CapsuleDragTip",
+      "tag": "du-capsule-drag-tip",
+      "className": "DuCapsuleDragTip",
+      "props": [
+        {
+          "vue": "label",
+          "js": "label",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "disabled",
+          "js": "disabled",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "helpInfo",
+          "js": "helpInfo",
+          "clearOnUndefined": false
+        }
+      ],
+      "events": [
+        "drop"
+      ],
+      "vueDefaultPassive": false,
+      "reactEvents": {
+        "onDrop": "drop"
+      },
+      "lines": {
+        "style": 11052,
+        "component": 11079,
+        "render": 11088,
+        "vue": 426,
+        "react": 361
+      }
+    },
+    {
+      "name": "SegmentedButton",
+      "tag": "du-segmented-button",
+      "className": "DuSegmentedButton",
+      "props": [
+        {
+          "vue": "glowMode",
+          "js": "glowMode",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "delegate",
+          "js": "delegate",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "glowEffectPortalTarget",
+          "js": "glowEffectPortalTarget",
+          "clearOnUndefined": true
+        },
+        {
+          "vue": "value",
+          "js": "value",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "layout",
+          "js": "layout",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "block",
+          "js": "block",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "appear",
+          "js": "appear",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "passive",
+          "js": "passive",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "disabled",
+          "js": "disabled",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "readonly",
+          "js": "readOnly",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "marker",
+          "js": "marker",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "itemGlowMode",
+          "js": "itemGlowMode",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "containerGlowMode",
+          "js": "containerGlowMode",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "containerGlowFlow",
+          "js": "containerGlowFlow",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "glowEffectZIndex",
+          "js": "glowEffectZIndex",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "selectable",
+          "js": "selectable",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "itemMinWidth",
+          "js": "itemMinWidth",
+          "clearOnUndefined": false
+        }
+      ],
+      "events": [
+        "click",
+        "before-change",
+        "change",
+        "update:value"
+      ],
+      "vueDefaultPassive": true,
+      "reactEvents": {
+        "onClick": "click",
+        "onBeforeChange": "before-change",
+        "onChange": "change",
+        "onUpdateValue": "update:value"
+      },
+      "lines": {
+        "style": 11111,
+        "component": 11652,
+        "render": 11986,
+        "vue": 438,
+        "react": 373
+      }
+    },
+    {
+      "name": "Tabbar",
+      "tag": "du-tabbar",
+      "className": "DuTabbar",
+      "props": [
+        {
+          "vue": "glowMode",
+          "js": "glowMode",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "value",
+          "js": "value",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "marker",
+          "js": "marker",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "layout",
+          "js": "layout",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "block",
+          "js": "block",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "itemMinWidth",
+          "js": "itemMinWidth",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "passive",
+          "js": "passive",
+          "clearOnUndefined": false
+        }
+      ],
+      "events": [
+        "before-change",
+        "change",
+        "update:value"
+      ],
+      "vueDefaultPassive": true,
+      "reactEvents": {
+        "onBeforeChange": "before-change",
+        "onChange": "change",
+        "onUpdateValue": "update:value"
+      },
+      "lines": {
+        "style": 12111,
+        "component": 12220,
+        "render": 12272,
+        "vue": 464,
+        "react": 391
+      }
+    },
+    {
+      "name": "ActionIcon",
+      "tag": "du-action-icon",
+      "className": "DuActionIcon",
+      "props": [
+        {
+          "vue": "glowMode",
+          "js": "glowMode",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "delegate",
+          "js": "delegate",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "glowEffectPortalTarget",
+          "js": "glowEffectPortalTarget",
+          "clearOnUndefined": true
+        },
+        {
+          "vue": "testId",
+          "js": "testId",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "name",
+          "js": "name",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "label",
+          "js": "label",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "color",
+          "js": "color",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "disabled",
+          "js": "disabled",
+          "clearOnUndefined": false
+        }
+      ],
+      "events": [
+        "click"
+      ],
+      "vueDefaultPassive": false,
+      "reactEvents": {
+        "onClick": "click"
+      },
+      "lines": {
+        "style": 12303,
+        "component": 12338,
+        "render": 12359,
+        "vue": 480,
+        "react": 402
+      }
+    },
+    {
+      "name": "SelectionChip",
+      "tag": "du-selection-chip",
+      "className": "DuSelectionChip",
+      "props": [
+        {
+          "vue": "testId",
+          "js": "testId",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "name",
+          "js": "name",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "selected",
+          "js": "selected",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "disabled",
+          "js": "disabled",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "block",
+          "js": "block",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "textOverflow",
+          "js": "textOverflow",
+          "clearOnUndefined": true
+        },
+        {
+          "vue": "overflowHelpInfo",
+          "js": "overflowHelpInfo",
+          "clearOnUndefined": true
+        },
+        {
+          "vue": "lines",
+          "js": "lines",
+          "clearOnUndefined": true
+        },
+        {
+          "vue": "readonly",
+          "js": "readOnly",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "value",
+          "js": "value",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "passive",
+          "js": "passive",
+          "clearOnUndefined": false
+        }
+      ],
+      "events": [
+        "change",
+        "update:selected"
+      ],
+      "vueDefaultPassive": true,
+      "reactEvents": {
+        "onChange": "change",
+        "onUpdateSelected": "update:selected"
+      },
+      "lines": {
+        "style": 12510,
+        "component": 12607,
+        "render": 12653,
+        "vue": 497,
+        "react": 414
+      }
+    },
+    {
+      "name": "FilterChip",
+      "tag": "du-filter-chip",
+      "className": "DuFilterChip",
+      "props": [
+        {
+          "vue": "testId",
+          "js": "testId",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "name",
+          "js": "name",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "selected",
+          "js": "selected",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "disabled",
+          "js": "disabled",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "readonly",
+          "js": "readOnly",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "value",
+          "js": "value",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "passive",
+          "js": "passive",
+          "clearOnUndefined": false
+        }
+      ],
+      "events": [
+        "change",
+        "update:selected"
+      ],
+      "vueDefaultPassive": true,
+      "reactEvents": {
+        "onChange": "change",
+        "onUpdateSelected": "update:selected"
+      },
+      "lines": {
+        "style": 12703,
+        "component": 12804,
+        "render": 12859,
+        "vue": 517,
+        "react": 427
+      }
+    },
+    {
+      "name": "ChipGroup",
+      "tag": "du-chip-group",
+      "className": "DuChipGroup",
+      "props": [
+        {
+          "vue": "multiple",
+          "js": "multiple",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "readonly",
+          "js": "readOnly",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "passive",
+          "js": "passive",
+          "clearOnUndefined": false
+        }
+      ],
+      "events": [
+        "change",
+        "update:value"
+      ],
+      "vueDefaultPassive": true,
+      "reactEvents": {
+        "onChange": "change",
+        "onUpdateValue": "update:value"
+      },
+      "lines": {
+        "style": 12412,
+        "component": 12440,
+        "render": 12497,
+        "vue": 533,
+        "react": 440
+      }
+    },
+    {
+      "name": "Toast",
+      "tag": "du-toast",
+      "className": "DuToast",
+      "props": [
+        {
+          "vue": "type",
+          "js": "type",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "message",
+          "js": "message",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "duration",
+          "js": "duration",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "closable",
+          "js": "closable",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "zIndex",
+          "js": "zIndex",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "renderAt",
+          "js": "renderAt",
+          "clearOnUndefined": false
+        }
+      ],
+      "events": [
+        "close"
+      ],
+      "vueDefaultPassive": false,
+      "reactEvents": {
+        "onClose": "close"
+      },
+      "lines": {
+        "style": 12913,
+        "component": 13024,
+        "render": 13115,
+        "vue": 545,
+        "react": 451
+      }
+    },
+    {
+      "name": "Progress",
+      "tag": "du-progress",
+      "className": "DuProgress",
+      "props": [
+        {
+          "vue": "value",
+          "js": "value",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "max",
+          "js": "max",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "size",
+          "js": "size",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "status",
+          "js": "status",
+          "clearOnUndefined": false
+        }
+      ],
+      "events": [],
+      "vueDefaultPassive": false,
+      "reactEvents": {},
+      "lines": {
+        "style": 13347,
+        "component": 13413,
+        "render": 13430,
+        "vue": 560,
+        "react": 461
+      }
+    },
+    {
+      "name": "Slider",
+      "tag": "du-slider",
+      "className": "DuSlider",
+      "props": [
+        {
+          "vue": "testId",
+          "js": "testId",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "name",
+          "js": "name",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "value",
+          "js": "value",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "min",
+          "js": "min",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "max",
+          "js": "max",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "step",
+          "js": "step",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "disabled",
+          "js": "disabled",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "readonly",
+          "js": "readOnly",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "passive",
+          "js": "passive",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "wheel",
+          "js": "wheel",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "wheelCommitDelay",
+          "js": "wheelCommitDelay",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "width",
+          "js": "width",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "label",
+          "js": "label",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "valueLabel",
+          "js": "valueLabel",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "unit",
+          "js": "unit",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "showValue",
+          "js": "showValue",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "helpInfo",
+          "js": "helpInfo",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "markers",
+          "js": "markers",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "subMarkers",
+          "js": "subMarkers",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "markerLabels",
+          "js": "markerLabels",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "hideCoveredMarkers",
+          "js": "hideCoveredMarkers",
+          "clearOnUndefined": false
+        }
+      ],
+      "events": [
+        "change",
+        "commit",
+        "update:value"
+      ],
+      "vueDefaultPassive": true,
+      "reactEvents": {
+        "onChange": "change",
+        "onCommit": "commit",
+        "onUpdateValue": "update:value"
+      },
+      "lines": {
+        "style": 13456,
+        "component": 13893,
+        "render": 14407,
+        "vue": 573,
+        "react": 473
+      }
+    },
+    {
+      "name": "ColorBalls",
+      "tag": "du-color-balls",
+      "className": "DuColorBalls",
+      "props": [
+        {
+          "vue": "name",
+          "js": "name",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "value",
+          "js": "value",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "format",
+          "js": "format",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "colors",
+          "js": "colors",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "selectedIndex",
+          "js": "selectedIndex",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "showPresets",
+          "js": "showPresets",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "presetColor",
+          "js": "presetColor",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "disabled",
+          "js": "disabled",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "readonly",
+          "js": "readOnly",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "passive",
+          "js": "passive",
+          "clearOnUndefined": false
+        }
+      ],
+      "events": [
+        "change",
+        "update:value",
+        "update:colors",
+        "update:selected-index"
+      ],
+      "vueDefaultPassive": true,
+      "reactEvents": {
+        "onChange": "change",
+        "onUpdateValue": "update:value",
+        "onUpdateColors": "update:colors",
+        "onUpdateSelectedIndex": "update:selected-index"
+      },
+      "lines": {
+        "style": 15426,
+        "component": 15719,
+        "render": 16043,
+        "vue": 603,
+        "react": 486
+      }
+    },
+    {
+      "name": "Tag",
+      "tag": "du-tag",
+      "className": "DuTag",
+      "props": [
+        {
+          "vue": "testId",
+          "js": "testId",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "variant",
+          "js": "variant",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "size",
+          "js": "size",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "appearance",
+          "js": "appearance",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "icon",
+          "js": "icon",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "disabled",
+          "js": "disabled",
+          "clearOnUndefined": false
+        }
+      ],
+      "events": [
+        "click"
+      ],
+      "vueDefaultPassive": false,
+      "reactEvents": {
+        "onClick": "click"
+      },
+      "lines": {
+        "style": 16165,
+        "component": 16349,
+        "render": 16384,
+        "vue": 622,
+        "react": 502
+      }
+    },
+    {
+      "name": "Button",
+      "tag": "du-button",
+      "className": "DuButton",
+      "props": [
+        {
+          "vue": "testId",
+          "js": "testId",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "variant",
+          "js": "variant",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "size",
+          "js": "size",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "icon",
+          "js": "icon",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "selected",
+          "js": "selected",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "disabled",
+          "js": "disabled",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "loading",
+          "js": "loading",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "block",
+          "js": "block",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "textOverflow",
+          "js": "textOverflow",
+          "clearOnUndefined": true
+        },
+        {
+          "vue": "lines",
+          "js": "lines",
+          "clearOnUndefined": true
+        },
+        {
+          "vue": "overflowHelpInfo",
+          "js": "overflowHelpInfo",
+          "clearOnUndefined": true
+        },
+        {
+          "vue": "type",
+          "js": "type",
+          "clearOnUndefined": false
+        }
+      ],
+      "events": [
+        "click"
+      ],
+      "vueDefaultPassive": false,
+      "reactEvents": {
+        "onClick": "click"
+      },
+      "lines": {
+        "style": 8049,
+        "component": 8316,
+        "render": 8353,
+        "vue": 637,
+        "react": 512
+      }
+    },
+    {
+      "name": "Input",
+      "tag": "du-input",
+      "className": "DuInput",
+      "props": [
+        {
+          "vue": "testId",
+          "js": "testId",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "testIds",
+          "js": "testIds",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "variant",
+          "js": "variant",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "value",
+          "js": "value",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "placeholder",
+          "js": "placeholder",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "spellcheck",
+          "js": "spellcheck",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "disabled",
+          "js": "disabled",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "readonly",
+          "js": "readOnly",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "clearable",
+          "js": "clearable",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "passive",
+          "js": "passive",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "maxlength",
+          "js": "maxlength",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "rows",
+          "js": "rows",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "status",
+          "js": "status",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "error",
+          "js": "error",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "compactFieldMessage",
+          "js": "compactFieldMessage",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "type",
+          "js": "type",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "min",
+          "js": "min",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "max",
+          "js": "max",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "block",
+          "js": "block",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "align",
+          "js": "align",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "name",
+          "js": "name",
+          "clearOnUndefined": false
+        }
+      ],
+      "events": [
+        "input",
+        "change",
+        "clear",
+        "update:value"
+      ],
+      "vueDefaultPassive": true,
+      "reactEvents": {
+        "onInput": "input",
+        "onChange": "change",
+        "onClear": "clear",
+        "onUpdateValue": "update:value"
+      },
+      "lines": {
+        "style": 14790,
+        "component": 14989,
+        "render": 15172,
+        "vue": 658,
+        "react": 524
+      }
+    },
+    {
+      "name": "InputNumber",
+      "tag": "du-input-number",
+      "className": "DuInputNumber",
+      "props": [
+        {
+          "vue": "testId",
+          "js": "testId",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "testIds",
+          "js": "testIds",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "value",
+          "js": "value",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "min",
+          "js": "min",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "max",
+          "js": "max",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "step",
+          "js": "step",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "precision",
+          "js": "precision",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "stepStrictly",
+          "js": "stepStrictly",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "disabled",
+          "js": "disabled",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "readonly",
+          "js": "readOnly",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "passive",
+          "js": "passive",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "name",
+          "js": "name",
+          "clearOnUndefined": false
+        }
+      ],
+      "events": [
+        "input",
+        "change",
+        "update:value"
+      ],
+      "vueDefaultPassive": true,
+      "reactEvents": {
+        "onInput": "input",
+        "onChange": "change",
+        "onUpdateValue": "update:value"
+      },
+      "lines": {
+        "style": 16445,
+        "component": 16534,
+        "render": 16667,
+        "vue": 688,
+        "react": 537
+      }
+    },
+    {
+      "name": "Select",
+      "tag": "du-select",
+      "className": "DuSelect",
+      "props": [
+        {
+          "vue": "blurEnabled",
+          "js": "blurEnabled",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "testId",
+          "js": "testId",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "testIds",
+          "js": "testIds",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "value",
+          "js": "value",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "multiple",
+          "js": "multiple",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "searchable",
+          "js": "searchable",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "clearable",
+          "js": "clearable",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "hideTagsOnSearch",
+          "js": "hideTagsOnSearch",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "query",
+          "js": "query",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "placeholder",
+          "js": "placeholder",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "disabled",
+          "js": "disabled",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "readonly",
+          "js": "readOnly",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "open",
+          "js": "open",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "renderAt",
+          "js": "renderAt",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "status",
+          "js": "status",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "error",
+          "js": "error",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "compactFieldMessage",
+          "js": "compactFieldMessage",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "block",
+          "js": "block",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "maxVisible",
+          "js": "maxVisible",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "maxTagCount",
+          "js": "maxTagCount",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "name",
+          "js": "name",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "passive",
+          "js": "passive",
+          "clearOnUndefined": false
+        }
+      ],
+      "events": [
+        "change",
+        "option-click",
+        "open-change",
+        "search",
+        "clear",
+        "update:value",
+        "update:open",
+        "update:query"
+      ],
+      "vueDefaultPassive": true,
+      "reactEvents": {
+        "onChange": "change",
+        "onOptionClick": "option-click",
+        "onOpenChange": "open-change",
+        "onSearch": "search",
+        "onClear": "clear",
+        "onUpdateValue": "update:value",
+        "onUpdateOpen": "update:open",
+        "onUpdateQuery": "update:query"
+      },
+      "lines": {
+        "style": 16735,
+        "component": 16991,
+        "render": 17459,
+        "vue": 709,
+        "react": 550
+      }
+    },
+    {
+      "name": "TextSelector",
+      "tag": "du-text-selector",
+      "className": "DuTextSelector",
+      "props": [
+        {
+          "vue": "blurEnabled",
+          "js": "blurEnabled",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "testId",
+          "js": "testId",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "value",
+          "js": "value",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "multiple",
+          "js": "multiple",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "open",
+          "js": "open",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "renderAt",
+          "js": "renderAt",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "disabled",
+          "js": "disabled",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "readonly",
+          "js": "readOnly",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "placeholder",
+          "js": "placeholder",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "maxVisible",
+          "js": "maxVisible",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "name",
+          "js": "name",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "passive",
+          "js": "passive",
+          "clearOnUndefined": false
+        }
+      ],
+      "events": [
+        "change",
+        "option-click",
+        "open-change",
+        "update:value",
+        "update:open"
+      ],
+      "vueDefaultPassive": true,
+      "reactEvents": {
+        "onChange": "change",
+        "onOptionClick": "option-click",
+        "onOpenChange": "open-change",
+        "onUpdateValue": "update:value",
+        "onUpdateOpen": "update:open"
+      },
+      "lines": {
+        "style": 18634,
+        "component": 18785,
+        "render": 19068,
+        "vue": 749,
+        "react": 572
+      }
+    },
+    {
+      "name": "Coachmark",
+      "tag": "du-coachmark",
+      "className": "DuCoachmark",
+      "props": [
+        {
+          "vue": "placement",
+          "js": "placement",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "tone",
+          "js": "tone",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "padding",
+          "js": "padding",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "trigger",
+          "js": "trigger",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "open",
+          "js": "open",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "disabled",
+          "js": "disabled",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "inline",
+          "js": "inline",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "block",
+          "js": "block",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "hideArrow",
+          "js": "hideArrow",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "trackReference",
+          "js": "trackReference",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "offset",
+          "js": "offset",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "width",
+          "js": "width",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "content",
+          "js": "content",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "coachmarkTitle",
+          "js": "coachmarkTitle",
+          "clearOnUndefined": true
+        },
+        {
+          "vue": "title",
+          "js": "title",
+          "clearOnUndefined": true
+        },
+        {
+          "vue": "description",
+          "js": "description",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "parent",
+          "js": "parent",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "zIndex",
+          "js": "zIndex",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "renderAt",
+          "js": "renderAt",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "showDelay",
+          "js": "showDelay",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "hideDelay",
+          "js": "hideDelay",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "passive",
+          "js": "passive",
+          "clearOnUndefined": false
+        }
+      ],
+      "events": [
+        "open-change",
+        "update:open"
+      ],
+      "vueDefaultPassive": true,
+      "reactEvents": {
+        "onOpenChange": "open-change",
+        "onUpdateOpen": "update:open"
+      },
+      "lines": {
+        "style": 3245,
+        "component": 3932,
+        "render": 4699,
+        "vue": 770,
+        "react": 591
+      }
+    },
+    {
+      "name": "Menu",
+      "tag": "du-menu",
+      "className": "DuMenu",
+      "props": [
+        {
+          "vue": "blurEnabled",
+          "js": "blurEnabled",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "maxVisible",
+          "js": "maxVisible",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "scrollable",
+          "js": "scrollable",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "listRole",
+          "js": "listRole",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "multiSelectable",
+          "js": "multiSelectable",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "trigger",
+          "js": "trigger",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "open",
+          "js": "open",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "disabled",
+          "js": "disabled",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "placement",
+          "js": "placement",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "offset",
+          "js": "offset",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "hideOnClick",
+          "js": "hideOnClick",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "showDelay",
+          "js": "showDelay",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "hideDelay",
+          "js": "hideDelay",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "passive",
+          "js": "passive",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "overlay",
+          "js": "overlay",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "parent",
+          "js": "parent",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "zIndex",
+          "js": "zIndex",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "renderAt",
+          "js": "renderAt",
+          "clearOnUndefined": false
+        }
+      ],
+      "events": [
+        "command",
+        "open-change",
+        "update:open"
+      ],
+      "vueDefaultPassive": true,
+      "reactEvents": {
+        "onCommand": "command",
+        "onOpenChange": "open-change",
+        "onUpdateOpen": "update:open"
+      },
+      "lines": {
+        "style": 17649,
+        "component": 17790,
+        "render": 18213,
+        "vue": 801,
+        "react": 604
+      }
+    },
+    {
+      "name": "MenuItem",
+      "tag": "du-menu-item",
+      "className": "DuMenuItem",
+      "props": [
+        {
+          "vue": "testId",
+          "js": "testId",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "type",
+          "js": "type",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "variant",
+          "js": "variant",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "value",
+          "js": "value",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "icon",
+          "js": "icon",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "disabled",
+          "js": "disabled",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "readonly",
+          "js": "readOnly",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "checked",
+          "js": "checked",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "selected",
+          "js": "selected",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "itemRole",
+          "js": "itemRole",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "passive",
+          "js": "passive",
+          "clearOnUndefined": false
+        }
+      ],
+      "events": [
+        "click",
+        "change",
+        "update:checked"
+      ],
+      "vueDefaultPassive": true,
+      "reactEvents": {
+        "onClick": "click",
+        "onChange": "change",
+        "onUpdateChecked": "update:checked"
+      },
+      "lines": {
+        "style": 18420,
+        "component": 18440,
+        "render": 18533,
+        "vue": 828,
+        "react": 617
+      }
+    },
+    {
+      "name": "DeviceCard",
+      "tag": "du-device-card",
+      "className": "DuDeviceCard",
+      "props": [
+        {
+          "vue": "glowMode",
+          "js": "glowMode",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "delegate",
+          "js": "delegate",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "glowEffectPortalTarget",
+          "js": "glowEffectPortalTarget",
+          "clearOnUndefined": true
+        },
+        {
+          "vue": "bgMode",
+          "js": "bgMode",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "type",
+          "js": "type",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "forcedHover",
+          "js": "forcedHover",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "hoverGlow",
+          "js": "hoverGlow",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "glowEffectZIndex",
+          "js": "glowEffectZIndex",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "hoverRotate",
+          "js": "hoverRotate",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "hoverScale",
+          "js": "hoverScale",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "interactionTarget",
+          "js": "interactionTarget",
+          "clearOnUndefined": false
+        }
+      ],
+      "events": [],
+      "vueDefaultPassive": false,
+      "reactEvents": {},
+      "lines": {
+        "style": 19161,
+        "component": 19401,
+        "render": 19620,
+        "vue": 848,
+        "react": 628
+      }
+    },
+    {
+      "name": "PerformanceCard",
+      "tag": "du-performance-card",
+      "className": "DuPerformanceCard",
+      "props": [
+        {
+          "vue": "cardTitle",
+          "js": "cardTitle",
+          "clearOnUndefined": true
+        },
+        {
+          "vue": "title",
+          "js": "title",
+          "clearOnUndefined": true
+        }
+      ],
+      "events": [],
+      "vueDefaultPassive": false,
+      "reactEvents": {},
+      "lines": {
+        "style": 19679,
+        "component": 19769,
+        "render": 19790,
+        "vue": 868,
+        "react": 638
+      }
+    },
+    {
+      "name": "PerformanceCardItem",
+      "tag": "du-performance-card-item",
+      "className": "DuPerformanceCardItem",
+      "props": [
+        {
+          "vue": "icon",
+          "js": "icon",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "itemTitle",
+          "js": "itemTitle",
+          "clearOnUndefined": true
+        },
+        {
+          "vue": "title",
+          "js": "title",
+          "clearOnUndefined": true
+        },
+        {
+          "vue": "helpInfo",
+          "js": "helpInfo",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "description",
+          "js": "description",
+          "clearOnUndefined": false
+        }
+      ],
+      "events": [],
+      "vueDefaultPassive": false,
+      "reactEvents": {},
+      "lines": {
+        "style": 19817,
+        "component": 19940,
+        "render": 20021,
+        "vue": 879,
+        "react": 648
+      }
+    },
+    {
+      "name": "CloudCard",
+      "tag": "du-cloud-card",
+      "className": "DuCloudCard",
+      "props": [
+        {
+          "vue": "icon",
+          "js": "icon",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "cardTitle",
+          "js": "cardTitle",
+          "clearOnUndefined": true
+        },
+        {
+          "vue": "title",
+          "js": "title",
+          "clearOnUndefined": true
+        },
+        {
+          "vue": "cardSubtitle",
+          "js": "subtitle",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "description",
+          "js": "description",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "bg",
+          "js": "bg",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "selected",
+          "js": "selected",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "tags",
+          "js": "tags",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "helpInfo",
+          "js": "helpInfo",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "likeHelpInfo",
+          "js": "likeHelpInfo",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "collectHelpInfo",
+          "js": "collectHelpInfo",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "deleteHelperInfo",
+          "js": "deleteHelperInfo",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "likeNum",
+          "js": "likeNum",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "collectNum",
+          "js": "collectNum",
+          "clearOnUndefined": false
+        }
+      ],
+      "events": [
+        "collect",
+        "like",
+        "delete"
+      ],
+      "vueDefaultPassive": false,
+      "reactEvents": {
+        "onCollect": "collect",
+        "onLike": "like",
+        "onDelete": "delete"
+      },
+      "lines": {
+        "style": 20101,
+        "component": 20410,
+        "render": 20637,
+        "vue": 893,
+        "react": 658
+      }
+    },
+    {
+      "name": "BrandBadge",
+      "tag": "du-brand-badge",
+      "className": "DuBrandBadge",
+      "props": [],
+      "events": [],
+      "vueDefaultPassive": false,
+      "reactEvents": {},
+      "lines": {
+        "style": 20694,
+        "component": 20734,
+        "render": 20735,
+        "vue": 916,
+        "react": 668
+      }
+    },
+    {
+      "name": "CssPage",
+      "tag": "du-css-page",
+      "className": "DuCssPage",
+      "props": [
+        {
+          "vue": "theme",
+          "js": "theme",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "typography",
+          "js": "typography",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "radius",
+          "js": "radius",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "shadow",
+          "js": "shadow",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "texture",
+          "js": "texture",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "gap",
+          "js": "gap",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "disabledOpacity",
+          "js": "disabledOpacity",
+          "clearOnUndefined": false
+        }
+      ],
+      "events": [],
+      "vueDefaultPassive": false,
+      "reactEvents": {},
+      "lines": {
+        "style": 20748,
+        "component": 20774,
+        "render": 20820,
+        "vue": 924,
+        "react": 678
+      }
+    },
+    {
+      "name": "CssConfig",
+      "tag": "du-css-config",
+      "className": "DuCssConfig",
+      "props": [
+        {
+          "vue": "theme",
+          "js": "theme",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "typography",
+          "js": "typography",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "radius",
+          "js": "radius",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "shadow",
+          "js": "shadow",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "texture",
+          "js": "texture",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "gap",
+          "js": "gap",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "disabledOpacity",
+          "js": "disabledOpacity",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "isolated",
+          "js": "isolated",
+          "clearOnUndefined": false
+        }
+      ],
+      "events": [],
+      "vueDefaultPassive": false,
+      "reactEvents": {},
+      "lines": {
+        "style": 20834,
+        "component": 20868,
+        "render": 20923,
+        "vue": 940,
+        "react": 688
+      }
+    },
+    {
+      "name": "CssDefaultConfig",
+      "tag": "du-css-default-config",
+      "className": "DuCssDefaultConfig",
+      "props": [
+        {
+          "vue": "theme",
+          "js": "theme",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "typography",
+          "js": "typography",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "radius",
+          "js": "radius",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "shadow",
+          "js": "shadow",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "texture",
+          "js": "texture",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "gap",
+          "js": "gap",
+          "clearOnUndefined": false
+        }
+      ],
+      "events": [],
+      "vueDefaultPassive": false,
+      "reactEvents": {},
+      "lines": {
+        "style": 20938,
+        "component": 20948,
+        "render": 20983,
+        "vue": 957,
+        "react": 698
+      }
+    },
+    {
+      "name": "DesignDemoCard",
+      "tag": "du-design-demo-card",
+      "className": "DuDesignDemoCard",
+      "props": [
+        {
+          "vue": "heading",
+          "js": "heading",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "description",
+          "js": "description",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "elevated",
+          "js": "elevated",
+          "clearOnUndefined": false
+        },
+        {
+          "vue": "pill",
+          "js": "pill",
+          "clearOnUndefined": false
+        }
+      ],
+      "events": [],
+      "vueDefaultPassive": false,
+      "reactEvents": {},
+      "lines": {
+        "style": 20996,
+        "component": 21050,
+        "render": 21058,
+        "vue": 972,
+        "react": 708
+      }
+    }
+  ],
+  "tokens": [
+    "--du-on-d-c1",
+    "--du-on-d-c2",
+    "--du-on-d-c4",
+    "--du-on-d-c6",
+    "--du-on-d-c7",
+    "--du-on-l-c2",
+    "--du-on-l-c4",
+    "--du-on-l-c6",
+    "--du-on-l-c7",
+    "--du-fill-p1",
+    "--du-fill-p2",
+    "--du-fill-p-3",
+    "--du-fill-p-4",
+    "--du-fill-p5",
+    "--du-fill-p6",
+    "--du-fill-p7",
+    "--du-fill-p8",
+    "--du-fill-p9",
+    "--du-fill-p10",
+    "--du-fill-p11",
+    "--du-fill-p12",
+    "--du-fill-p13",
+    "--du-fill-p14",
+    "--du-fill-p15",
+    "--du-bg-b1",
+    "--du-bg-b2",
+    "--du-bg-b3",
+    "--du-bg-b4",
+    "--du-accent-blue",
+    "--du-accent-blue-2",
+    "--du-accent-blue-3",
+    "--du-accent-blue-4",
+    "--du-accent-red",
+    "--du-accent-orange",
+    "--du-accent-yellow",
+    "--du-accent-green",
+    "--du-accent-purple",
+    "--du-accent-blue-soft",
+    "--du-accent-red-soft",
+    "--du-accent-orange-soft",
+    "--du-accent-yellow-soft",
+    "--du-accent-green-soft",
+    "--du-vivid-1",
+    "--du-vivid-2",
+    "--du-vivid-3",
+    "--du-vivid-4",
+    "--du-vivid-5",
+    "--du-vivid-6",
+    "--du-vivid-7",
+    "--du-vivid-8",
+    "--du-vivid-9",
+    "--du-vivid-10",
+    "--du-soft-1",
+    "--du-soft-2",
+    "--du-soft-3",
+    "--du-soft-4",
+    "--du-soft-5",
+    "--du-soft-6",
+    "--du-soft-7",
+    "--du-soft-8",
+    "--du-soft-9",
+    "--du-soft-10",
+    "--du-c-v1-red",
+    "--du-c-v2-orange",
+    "--du-c-v3-yellow",
+    "--du-c-v4-green",
+    "--du-c-v5-mint",
+    "--du-c-v6-cyan",
+    "--du-c-v7-azure",
+    "--du-c-v8-blue",
+    "--du-c-v9-violet",
+    "--du-c-v10-purple",
+    "--du-state-hover",
+    "--du-state-hover-strong",
+    "--du-state-press",
+    "--du-state-press-strong",
+    "--du-state-disabled",
+    "--du-state-focus-ring",
+    "--du-state-focus",
+    "--du-glass-btn",
+    "--du-glass-topbar",
+    "--du-glass-sweep",
+    "--du-design-partition-bg",
+    "--du-font-family-base",
+    "--du-typo-regular-weight",
+    "--du-typo-semibold-weight",
+    "--du-typo-headline-semibold-display-size",
+    "--du-typo-headline-semibold-display-line-height",
+    "--du-typo-headline-semibold-display-letter-spacing",
+    "--du-typo-headline-semibold-display-s-size",
+    "--du-typo-headline-semibold-display-s-line-height",
+    "--du-typo-headline-semibold-display-s-letter-spacing",
+    "--du-typo-headline-semibold-xxxl-size",
+    "--du-typo-headline-semibold-xxxl-line-height",
+    "--du-typo-headline-semibold-xxxl-letter-spacing",
+    "--du-typo-headline-semibold-xxl-size",
+    "--du-typo-headline-semibold-xxl-line-height",
+    "--du-typo-headline-semibold-xxl-letter-spacing",
+    "--du-typo-headline-semibold-xl-size",
+    "--du-typo-headline-semibold-xl-line-height",
+    "--du-typo-headline-semibold-xl-letter-spacing",
+    "--du-typo-headline-semibold-l-size",
+    "--du-typo-headline-semibold-l-line-height",
+    "--du-typo-headline-semibold-l-letter-spacing",
+    "--du-typo-headline-semibold-m-size",
+    "--du-typo-headline-semibold-m-line-height",
+    "--du-typo-headline-semibold-m-letter-spacing",
+    "--du-typo-headline-semibold-s-size",
+    "--du-typo-headline-semibold-s-line-height",
+    "--du-typo-headline-semibold-s-letter-spacing",
+    "--du-typo-headline-semibold-xs-size",
+    "--du-typo-headline-semibold-xs-line-height",
+    "--du-typo-headline-semibold-xs-letter-spacing",
+    "--du-typo-headline-semibold-xxs-size",
+    "--du-typo-headline-semibold-xxs-line-height",
+    "--du-typo-headline-semibold-xxs-letter-spacing",
+    "--du-typo-body-regular-xl-size",
+    "--du-typo-body-regular-xl-line-height",
+    "--du-typo-body-regular-xl-letter-spacing",
+    "--du-typo-body-regular-m-size",
+    "--du-typo-body-regular-m-line-height",
+    "--du-typo-body-regular-m-letter-spacing",
+    "--du-typo-body-regular-s-size",
+    "--du-typo-body-regular-s-line-height",
+    "--du-typo-body-regular-s-letter-spacing",
+    "--du-typo-body-regular-xs-size",
+    "--du-typo-body-regular-xs-line-height",
+    "--du-typo-body-regular-xs-letter-spacing",
+    "--du-radius-round-corner-xs",
+    "--du-radius-round-corner-s",
+    "--du-radius-round-corner-m",
+    "--du-radius-round-corner-l",
+    "--du-radius-round-corner-20",
+    "--du-radius-round-corner-xl",
+    "--du-radius-round-corner-xxl",
+    "--du-radius-round-corner-xxxl",
+    "--du-radius-round-corner-full",
+    "--du-shadow-l1",
+    "--du-shadow-l1-backdrop-blur",
+    "--du-shadow-l2",
+    "--du-shadow-l2-backdrop-blur",
+    "--du-shadow-l3",
+    "--du-shadow-l3-backdrop-blur",
+    "--du-shadow-l4",
+    "--du-shadow-l4-backdrop-blur",
+    "--du-shadow-l5",
+    "--du-shadow-l5-backdrop-blur",
+    "--du-shadow-l6",
+    "--du-shadow-l6-backdrop-blur",
+    "--du-texture-topbar",
+    "--du-texture-topbar-backdrop-blur",
+    "--du-texture-card",
+    "--du-texture-card-backdrop-blur",
+    "--du-texture-btn",
+    "--du-texture-btn-backdrop-blur",
+    "--du-gradient-fill-tile",
+    "--du-gradient-fill-wallpaper",
+    "--du-gradient-fill-immersive-hover",
+    "--du-gradient-stroke-home-card",
+    "--du-gradient-stroke-home-immersive-hover",
+    "--du-gradient-stroke-dialog-card",
+    "--du-gradient-stroke-panel",
+    "--du-glow-hover-color",
+    "--du-glow-hover-opacity",
+    "--du-glow-hover-blur",
+    "--du-glow-hover-active-opacity",
+    "--du-glow-hover-shadow",
+    "--du-gap-4",
+    "--du-gap-8",
+    "--du-gap-12",
+    "--du-gap-16",
+    "--du-gap-20",
+    "--du-gap-24",
+    "--du-gap-28",
+    "--du-gap-32",
+    "--du-gap-36",
+    "--du-gap-40",
+    "--du-gap-44",
+    "--du-gap-48",
+    "--du-gap-52",
+    "--du-gap-56",
+    "--du-gap-60",
+    "--du-gap-64",
+    "--du-menu-solid-bg",
+    "--du-menu-solid-shadow",
+    "--du-font-size-xs",
+    "--du-font-size-sm",
+    "--du-font-size-md",
+    "--du-font-size-lg",
+    "--du-line-height-tight",
+    "--du-line-height-sm",
+    "--du-line-height-md",
+    "--du-radius-xs",
+    "--du-radius-sm",
+    "--du-radius-md",
+    "--du-radius-lg",
+    "--du-size-icon-sm",
+    "--du-size-icon-md",
+    "--du-size-icon-lg",
+    "--du-size-control-sm",
+    "--du-size-control-md",
+    "--du-size-control-lg",
+    "--du-duration",
+    "--du-easing-emphasized",
+    "--du-disabled-opacity"
+  ],
+  "icons": 499
+}

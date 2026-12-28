@@ -1,0 +1,28 @@
+{
+  "name": "idock-ui",
+  "version": "1.0.0",
+  "private": true,
+  "description": "idock 桌面组件库与设计规范",
+  "main": "desktop/main.cjs",
+  "scripts": {
+    "start": "node scripts/run.cjs",
+    "verify": "node scripts/bundle.cjs",
+    "build:local": "node scripts/bundle.cjs --build",
+    "test": "npm run brand:check && npm run verify && npm run compare && npm run check:guide && node scripts/test-dom.cjs",
+    "test:desktop": "npm run verify && node scripts/run.cjs --smoke",
+    "compare": "node scripts/compare-styles.cjs",
+    "check:guide": "node scripts/check-guide.cjs",
+    "brand:check": "node scripts/check-brand.cjs",
+    "assets:devices": "node scripts/devices.cjs",
+    "build:mac": "node scripts/build-mac.cjs"
+  },
+  "devDependencies": {
+    "electron": "40.10.2",
+    "jsdom": "26.1.0",
+    "prettier": "3.8.2",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "vue": "3.5.22"
+  },
+  "productName": "idock"
+}

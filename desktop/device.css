@@ -1,0 +1,165 @@
+/* Host values used by the desktop page around the original scoped CSS. */
+:root {
+  --mc-font-size-font24: 24px;
+  --mc-line-height-font24: 32px;
+  --device-detail-sidebar-width: 320px;
+  --device-card-min-width: 324px;
+  --device-card-max-width: 440px;
+  --device-card-width: var(--device-card-max-width);
+  --device-list-gap: 24px;
+  --device-list-side-space: 72px;
+  --device-list-min-width: 0px;
+  --device-list-max-width: 1368px;
+}
+@media (max-width: 1439px) {
+  .device-list--grid {
+    --device-card-width: clamp(324px, calc((100% - 48px) / 3), 440px);
+  }
+}
+.connect-device-content--immersive {
+  --device-list-min-width: 1352px;
+  --device-list-max-width: 1760px;
+}
+.device-card-shell {
+  cursor: pointer;
+  font-family: var(--du-font-family-base);
+}
+.device-card-shell:not(.is-immersive) .device-card {
+  width: 100%;
+}
+.device-card-img img {
+  pointer-events: none;
+  object-fit: contain;
+}
+.device-card-img {
+  margin: 0;
+}
+.device-card-switch-wrapper .device-card-switch:focus-within {
+  visibility: visible;
+  opacity: 1;
+}
+.device-card-switch button {
+  box-sizing: border-box;
+}
+.devices .connect-device-content__body {
+  flex-shrink: 0;
+}
+.devices .device-list--grid {
+  min-height: 400px;
+}
+.devices .connect-device-content--immersive .connect-device-content__footer {
+  margin-top: 16px;
+  margin-bottom: 0;
+}
+.connect-device-content--view-transitioning .device-list {
+  pointer-events: none;
+}
+.device-card-shell.is-immersive .device-card-status {
+  white-space: nowrap;
+}
+body:not([data-page='components']) > .device-detail-layout__background {
+  display: none;
+}
+body[data-page='components'] main {
+  position: relative;
+  z-index: 1;
+}
+#library-list du-capsule-choice {
+  width: 100%;
+  margin-bottom: 8px;
+  cursor: pointer;
+}
+#library-list du-capsule-choice small {
+  display: block;
+  max-width: 132px;
+  pointer-events: none;
+}
+#library-list du-capsule-choice:focus-visible {
+  border-radius: 75px;
+}
+#view .device-card-shell .device-card-switch button {
+  color: inherit;
+}
+#stage .choices {
+  display: grid;
+  gap: 8px;
+  width: 280px;
+}
+#stage .variants {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+#stage .variants.stacked {
+  flex-direction: column;
+}
+#stage .variants du-input {
+  width: 240px;
+}
+#stage du-capsule-button[block] {
+  width: 280px;
+}
+#stage du-performance-card-item .control-line {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+#stage .du-slider-wrap {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+#stage du-layout {
+  max-width: 100%;
+}
+#stage du-icon {
+  flex-shrink: 0;
+}
+#stage [data-replay] {
+  margin-top: 10px;
+}
+
+#workspace {
+  flex: 1;
+  min-height: 0;
+  position: relative;
+  display: flex;
+  overflow: hidden;
+}
+#view {
+  min-width: 0;
+}
+#workspace .app-route-connect-page {
+  overflow: hidden;
+  background: var(--du-bg-b1);
+}
+body:not([data-page='appearance']) #back,
+body:not([data-page='appearance']) .app-header__title,
+body[data-page='appearance'] #logo,
+body[data-page='appearance'] #nav,
+body[data-page='appearance'] #utility {
+  display: none;
+}
+#theme {
+  cursor: pointer;
+}
+#view.appearance {
+  overflow: hidden;
+}
+.theme-preview-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--du-gap-24);
+  margin: 24px 0;
+}
+.theme-preview-scroller {
+  min-height: 0;
+  overflow: auto;
+  padding: 8px;
+  margin: 8px -8px 0;
+}
+.theme-preview-scroller h2 {
+  margin-top: 8px;
+}

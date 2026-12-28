@@ -1,0 +1,1202 @@
+[
+  {
+    "tag": "du-icon",
+    "styleSHA256": "4f0d7ce7d3ae97a2bd8b6f471b72f56e0e8bbbeabcdf725a9622bdefcdcd7170",
+    "classSHA256": "9936ca17d11e910784bf95f37c75697a5c9b1f608f4dcff50317dea9747f4d63",
+    "attributes": [
+      "name",
+      "symbol",
+      "size",
+      "color",
+      "label",
+      "decorative",
+      "classname"
+    ],
+    "states": [],
+    "timings": [],
+    "keyframes": []
+  },
+  {
+    "tag": "du-loading-icon",
+    "styleSHA256": "dae54c5e7780fb92f96be836222387b7e81cd3f30a5c67a3cb40933a0a38f13f",
+    "classSHA256": "4b3b2e3aa1d41ae2dd14b887ca911592432999318686df712461dc6ea8f576f9",
+    "attributes": [
+      "size",
+      "label",
+      "variant",
+      "classname"
+    ],
+    "states": [],
+    "timings": [
+      "animation du-loading-icon-rotate var(--du-loading-icon-rotate-duration, 2s) linear infinite",
+      "animation du-loading-icon-dash var(--du-loading-icon-dash-duration, 1.5s) ease-in-out infinite"
+    ],
+    "keyframes": [
+      "du-loading-icon-rotate",
+      "du-loading-icon-dash"
+    ]
+  },
+  {
+    "tag": "du-toast-icon",
+    "styleSHA256": "0dafbb38a145a19339e0d5fa0772e881eabef729147632f20abd1756bad04fed",
+    "classSHA256": "5d32c188816d48c4e6e50acdb54a2a09307ef772912bebe8b403eb1137c8136b",
+    "attributes": [
+      "type",
+      "classname"
+    ],
+    "states": [],
+    "timings": [],
+    "keyframes": []
+  },
+  {
+    "tag": "du-switch",
+    "styleSHA256": "1318d5bf477292824f75c37e1c389bef7eff02671626ad3dd4f3fc1b49582053",
+    "classSHA256": "cdd6fa70b75d061300a353ebeaaacd2a1e3d18febc636840e245aa509fd2aece",
+    "attributes": [
+      "name",
+      "readonly",
+      "test-id",
+      "checked",
+      "disabled",
+      "loading",
+      "passive",
+      "classname"
+    ],
+    "states": [
+      "hover",
+      "focus",
+      "disabled",
+      "checked"
+    ],
+    "timings": [
+      "transition background-color var(--du-duration, 300ms) ease",
+      "transition opacity var(--du-duration, 300ms) ease",
+      "transition left var(--du-duration, 300ms) ease",
+      "transition background-color var(--du-duration, 300ms) ease, opacity var(--du-duration, 300ms) ease"
+    ],
+    "keyframes": []
+  },
+  {
+    "tag": "du-checkbox",
+    "styleSHA256": "99494a26a9195b37b2015031e24fb74df92e82b695c136aeea974bfc49734b32",
+    "classSHA256": "ced2d00d7ce2216bb8bffa8a591c99304433577a54a2e4ba32b99ae9b72e7bea",
+    "attributes": [
+      "name",
+      "readonly",
+      "test-id",
+      "checked",
+      "indeterminate",
+      "disabled",
+      "passive",
+      "value",
+      "classname"
+    ],
+    "states": [
+      "hover",
+      "active",
+      "focus",
+      "disabled",
+      "checked"
+    ],
+    "timings": [
+      "transition background-color var(--du-duration-normal) ease, border-color var(--du-duration-normal) ease, opacity var(--du-duration-normal) ease"
+    ],
+    "keyframes": []
+  },
+  {
+    "tag": "du-layout",
+    "styleSHA256": "6524c12b4479739975034f3dd63e92c77a7ace73102d1bc51d1d6c04f4dfd642",
+    "classSHA256": "840051879f40701bd44e7fb2f63f42a9c49b6b7798c02c6ffe2e7cb2e77a6e28",
+    "attributes": [
+      "width",
+      "min-width",
+      "max-width",
+      "height",
+      "min-height",
+      "max-height",
+      "gap",
+      "text-overflow",
+      "overflow-help-info",
+      "lines",
+      "overflow",
+      "disabled",
+      "classname"
+    ],
+    "states": [
+      "disabled"
+    ],
+    "timings": [],
+    "keyframes": []
+  },
+  {
+    "tag": "du-scroll-area",
+    "styleSHA256": "18bf39d1371214548025293820507d35f32f607d1e83069edd70f284535a33b5",
+    "classSHA256": "23a963f42d7525c9baa4ccc8fc012a8cad154c1ec2fdaccafa593149ee6a28cf",
+    "attributes": [
+      "autohide",
+      "hide-delay",
+      "scrollbar-padding",
+      "disabled",
+      "classname"
+    ],
+    "states": [
+      "disabled"
+    ],
+    "timings": [
+      "transition opacity var(--du-duration-normal, var(--du-duration, 0.3s)) ease"
+    ],
+    "keyframes": []
+  },
+  {
+    "tag": "du-scroll-lrc",
+    "styleSHA256": "65d612fc4751a208ec739c7df3c30676f90c6bb0641e042d09760fb016c0eb64",
+    "classSHA256": "a4f6ea24637e0f4366ecd418b77abb39097b2748a79fa3c7a22dca884b5ce3a5",
+    "attributes": [
+      "step-ratio",
+      "threshold",
+      "show-arrows",
+      "trigger",
+      "hover-interval",
+      "disabled",
+      "classname"
+    ],
+    "states": [
+      "hover",
+      "focus",
+      "disabled"
+    ],
+    "timings": [
+      "transition transform var(--du-duration-normal, var(--du-duration, 0.3s)) ease",
+      "transition-timing-function linear",
+      "transition color var(--du-duration-normal, var(--du-duration, 0.3s)) ease"
+    ],
+    "keyframes": []
+  },
+  {
+    "tag": "du-floating-panel",
+    "styleSHA256": "e844487f6503187ee03609340733778b9dc93b0ec542051377383e97e06c8ab5",
+    "classSHA256": "60a8c87cf4c5336cc0951bc059c6ab1438aaf23379fe9011bd65ca8f2126a73b",
+    "attributes": [
+      "open",
+      "parent",
+      "z-index",
+      "render-at",
+      "appear",
+      "description",
+      "scrollable",
+      "disabled",
+      "closing",
+      "classname"
+    ],
+    "states": [
+      "disabled",
+      "appear",
+      "closing",
+      "open"
+    ],
+    "timings": [
+      "animation du-floating-panel-appear var(--du-duration-normal, var(--du-duration, 0.3s)) ease",
+      "animation du-floating-panel-exit var(--du-duration-normal, var(--du-duration, 0.3s)) ease forwards"
+    ],
+    "keyframes": [
+      "du-floating-panel-appear",
+      "du-floating-panel-exit"
+    ]
+  },
+  {
+    "tag": "du-popper-mutually-exclusive",
+    "styleSHA256": "a8ddb7d58f7aa6c67f8b884a356c9e14ee56d4f68721748f606bf41c687d4d45",
+    "classSHA256": "0926d2ebcd8dd20f1880a3f2a62e62df0a8d7a020384dcaed4cb45a6fca106b8",
+    "attributes": [
+      "classname"
+    ],
+    "states": [],
+    "timings": [],
+    "keyframes": []
+  },
+  {
+    "tag": "du-overlay",
+    "styleSHA256": "93dfe7e50b0d6e3c7f1fb3d57bcb2429ceec1ed9a584424b6cc1f0fb1f65e18a",
+    "classSHA256": "78e90bf20e77496f9a89043f21548008618460433348c9dd8b5765de92177d30",
+    "attributes": [
+      "blur-enabled",
+      "open",
+      "appear",
+      "closing",
+      "disabled",
+      "render-at",
+      "classname"
+    ],
+    "states": [
+      "disabled",
+      "appear",
+      "closing"
+    ],
+    "timings": [
+      "animation du-overlay-backdrop-appear var(--du-duration-normal, var(--du-duration, 0.3s)) ease",
+      "animation du-overlay-backdrop-exit var(--du-duration-normal, var(--du-duration, 0.3s)) ease forwards",
+      "animation du-overlay-content-appear var(--du-duration-normal, var(--du-duration, 0.3s)) ease",
+      "animation du-overlay-content-exit var(--du-duration-normal, var(--du-duration, 0.3s)) ease forwards",
+      "animation du-overlay-content-exit var(--du-duration-normal, var(--du-duration, 0.3s)) ease forwards"
+    ],
+    "keyframes": [
+      "du-overlay-backdrop-appear",
+      "du-overlay-backdrop-exit",
+      "du-overlay-content-appear",
+      "du-overlay-content-exit"
+    ]
+  },
+  {
+    "tag": "du-popup",
+    "styleSHA256": "80f0737808aa87dc8d4c9d9f322476baa9602bf451a30cda69c83b2794539112",
+    "classSHA256": "21bdafe55008a427090f0edc1a9713071488c10b4405852ae2cd0c997d2d4978",
+    "attributes": [
+      "blur-enabled",
+      "test-ids",
+      "open",
+      "appear",
+      "size",
+      "popup-title",
+      "closeable",
+      "close-on-overlay",
+      "parent",
+      "z-index",
+      "render-at",
+      "scrollable",
+      "closing",
+      "passive",
+      "classname",
+      "title"
+    ],
+    "states": [
+      "active",
+      "focus",
+      "appear",
+      "closing",
+      "open"
+    ],
+    "timings": [
+      "animation du-popup-content-appear var(--du-duration-normal, var(--du-duration, 0.3s)) ease",
+      "animation du-popup-content-exit var(--du-duration-normal, var(--du-duration, 0.3s)) ease forwards"
+    ],
+    "keyframes": [
+      "du-popup-content-appear",
+      "du-popup-content-exit"
+    ]
+  },
+  {
+    "tag": "du-popup-panel",
+    "styleSHA256": "12141b95a16d9a661ad79b463a756f9f7be83b07c1f3a3a84568974c96d22beb",
+    "classSHA256": "e514eb44a5fc153d990613f78e926e99f904800e9d015ee9dda8b08563d8c546",
+    "attributes": [
+      "blur-enabled",
+      "test-ids",
+      "open",
+      "appear",
+      "size",
+      "popup-title",
+      "closeable",
+      "close-on-overlay",
+      "parent",
+      "z-index",
+      "render-at",
+      "scrollable",
+      "closing",
+      "passive",
+      "placement",
+      "width",
+      "height",
+      "background",
+      "classname",
+      "title"
+    ],
+    "states": [
+      "focus",
+      "closing",
+      "open"
+    ],
+    "timings": [],
+    "keyframes": []
+  },
+  {
+    "tag": "du-card",
+    "styleSHA256": "a01e5ead8d5a60b0b27bdb2fe57e3f84ceeaf29fe03ad76be14dba3f254c1a42",
+    "classSHA256": "dfbcb000dabc7dd70d04fcb46969a54a73210eb79efcca7dc375877c1b493491",
+    "attributes": [
+      "card-title",
+      "description",
+      "heading",
+      "layout",
+      "plain",
+      "scrollable",
+      "disabled",
+      "classname",
+      "title"
+    ],
+    "states": [
+      "disabled"
+    ],
+    "timings": [],
+    "keyframes": []
+  },
+  {
+    "tag": "du-card-group",
+    "styleSHA256": "05dcfb0486705cc7d99783b11171e5e17d259b53ac018daf87a8b492874a8f39",
+    "classSHA256": "31891be05aa5772c952be9f4cbba57cc5aa7163056e975da1f7dc6d18ed122f4",
+    "attributes": [
+      "disabled",
+      "classname"
+    ],
+    "states": [
+      "disabled"
+    ],
+    "timings": [],
+    "keyframes": []
+  },
+  {
+    "tag": "du-glow-effect",
+    "styleSHA256": "a8ddb7d58f7aa6c67f8b884a356c9e14ee56d4f68721748f606bf41c687d4d45",
+    "classSHA256": "65c851296d7563887a1a991f67f2ed0899333997d5d379bc90012fa805535a4c",
+    "attributes": [
+      "delegate",
+      "portal-target",
+      "mode",
+      "theme-aware",
+      "color",
+      "disabled",
+      "z-index",
+      "disable-event",
+      "glow-shape-follower",
+      "clip-shape-follower",
+      "event-target",
+      "classname"
+    ],
+    "states": [],
+    "timings": [],
+    "keyframes": []
+  },
+  {
+    "tag": "du-capsule-layout",
+    "styleSHA256": "7b1ead8ee6d40ac4909b0abd2507e324f9fdc489ea33ef3b3f452baf214f53c7",
+    "classSHA256": "0973ed2f2108b4d00d5ac66abf9505f3b9ff5f932bb0ad9ae7bc0cac1e8ac7a8",
+    "attributes": [
+      "glow-mode",
+      "type",
+      "hover-glow",
+      "glow-effect-z-index",
+      "glow-effect-portal-target",
+      "delegate",
+      "disabled",
+      "block",
+      "drag-over",
+      "help-info",
+      "classname"
+    ],
+    "states": [
+      "hover",
+      "active",
+      "disabled"
+    ],
+    "timings": [
+      "transition background var(--du-duration-fast, 0.15s) ease, border-color var(--du-duration-fast, 0.15s) ease, box-shadow var(--du-duration-fast, 0.15s) ease, backdrop-filter var(--du-duration-fast, 0.15s) ease",
+      "transition opacity 200ms ease"
+    ],
+    "keyframes": []
+  },
+  {
+    "tag": "du-capsule-choice",
+    "styleSHA256": "ceeef4ef2a9f695a703a70834e5ea08fe547211fe7b53a87d3277c000c449f9a",
+    "classSHA256": "12f59958d48d9d046ad571061fa9034667e08fe424aaf014e8fccf90b6e72372",
+    "attributes": [
+      "glow-mode",
+      "test-id",
+      "choice-title",
+      "icon",
+      "active-icon",
+      "active",
+      "type",
+      "hover-glow",
+      "glow-effect-portal-target",
+      "delegate",
+      "disabled",
+      "help-info",
+      "classname",
+      "title"
+    ],
+    "states": [
+      "hover",
+      "active",
+      "disabled"
+    ],
+    "timings": [],
+    "keyframes": []
+  },
+  {
+    "tag": "du-capsule-button",
+    "styleSHA256": "ed1d6217fbee9404834d11685f11267cda3abfcb4bbd041b071a4abe86c603e6",
+    "classSHA256": "9d8d08fe0d6f394a82c9c4b6e0d2f5b50be51efc91d712af8b1b553254d20d5c",
+    "attributes": [
+      "glow-mode",
+      "button-title",
+      "icon",
+      "hover-glow",
+      "glow-effect-portal-target",
+      "delegate",
+      "disabled",
+      "block",
+      "help-info",
+      "classname",
+      "title"
+    ],
+    "states": [
+      "hover",
+      "active",
+      "disabled"
+    ],
+    "timings": [],
+    "keyframes": []
+  },
+  {
+    "tag": "du-capsule-drag-tip",
+    "styleSHA256": "d23efe2658989f397dbcd8927eff2961c37f7b78ffa3dbef2681ea9482d4dd05",
+    "classSHA256": "fad21b98c4c5d955622c3d16c14f8764a9b2547ec4acb7a4e0b2c0959891d50a",
+    "attributes": [
+      "label",
+      "disabled",
+      "help-info",
+      "classname"
+    ],
+    "states": [],
+    "timings": [],
+    "keyframes": []
+  },
+  {
+    "tag": "du-segmented-button",
+    "styleSHA256": "c035f27393adc285eec6072fb5d89dca11557dc0ec240263adb1f7bf9bdb29f5",
+    "classSHA256": "d4f7cb99a78f6dd54ef1b000564dd0c68d9cdeb59ee32285642e930dd9635bf3",
+    "attributes": [
+      "glow-mode",
+      "value",
+      "layout",
+      "block",
+      "appear",
+      "passive",
+      "disabled",
+      "readonly",
+      "marker",
+      "item-glow-mode",
+      "container-glow-mode",
+      "container-glow-flow",
+      "glow-effect-z-index",
+      "glow-effect-portal-target",
+      "delegate",
+      "selectable",
+      "item-min-width",
+      "classname"
+    ],
+    "states": [
+      "hover",
+      "active",
+      "focus",
+      "disabled",
+      "selected",
+      "appear",
+      "readonly"
+    ],
+    "timings": [
+      "transition transform var(--du-segmented-duration, var(--du-duration-normal, var(--du-duration, 0.3s))) cubic-bezier(0.2, 0.8, 0.2, 1), width var(--du-segmented-duration, var(--du-duration-normal, var(--du-duration, 0.3s))) cubic-bezier(0.2, 0.8, 0.2, 1), border-radius var(--du-segmented-duration, var(--du-duration-normal, var(--du-duration, 0.3s))) cubic-bezier(0.2, 0.8, 0.2, 1), background var(--du-segmented-duration, var(--du-duration-normal, var(--du-duration, 0.3s))) ease, opacity var(--du-segmented-duration, var(--du-duration-normal, var(--du-duration, 0.3s))) ease",
+      "animation du-segmented-marker-appear var(--du-segmented-duration, var(--du-duration-normal, var(--du-duration, 0.3s))) ease",
+      "transition opacity var(--du-duration-fast, 0.15s) ease",
+      "transition opacity 200ms ease",
+      "transition-property opacity, display",
+      "transition-behavior allow-discrete",
+      "transition overflow 0s 200ms allow-discrete",
+      "transition-delay 0s",
+      "transition-delay 0s",
+      "transition text-shadow 200ms ease"
+    ],
+    "keyframes": [
+      "du-segmented-marker-appear"
+    ]
+  },
+  {
+    "tag": "du-tabbar",
+    "styleSHA256": "7474366c9c6f446c01f815f4c84d76fba444519416fa60a8cf0453e431686cbe",
+    "classSHA256": "3f2b580734fcd03d4b4f54785da2ed3be56bd6acbae633904eb199f7ffe764c6",
+    "attributes": [
+      "glow-mode",
+      "value",
+      "marker",
+      "layout",
+      "block",
+      "passive",
+      "item-min-width",
+      "classname"
+    ],
+    "states": [],
+    "timings": [
+      "transition opacity var(--du-duration-fast, 0.15s) ease"
+    ],
+    "keyframes": []
+  },
+  {
+    "tag": "du-action-icon",
+    "styleSHA256": "cd20d22db5b3da16a113e3925b344733053cab7ac760977de4abd72cf6b0dfdc",
+    "classSHA256": "4830f844b6962d326e9691c5045f2f270d87a1966d858bf55ef9b850355f38e5",
+    "attributes": [
+      "glow-mode",
+      "test-id",
+      "name",
+      "label",
+      "color",
+      "disabled",
+      "glow-effect-portal-target",
+      "delegate",
+      "classname"
+    ],
+    "states": [],
+    "timings": [],
+    "keyframes": []
+  },
+  {
+    "tag": "du-selection-chip",
+    "styleSHA256": "497d43e9910a8136621675ebaef27979a87c3c799e7495ededd66b7b1bb129dc",
+    "classSHA256": "724e931882313a600828226fff3e51a3a13205df53f1479f1e91b1773d188221",
+    "attributes": [
+      "name",
+      "readonly",
+      "test-id",
+      "selected",
+      "disabled",
+      "block",
+      "text-overflow",
+      "overflow-help-info",
+      "lines",
+      "passive",
+      "value",
+      "classname"
+    ],
+    "states": [
+      "hover",
+      "focus",
+      "disabled",
+      "selected"
+    ],
+    "timings": [
+      "transition background-color var(--du-duration-normal, 0.2s) ease, border-color var(--du-duration-normal, 0.2s) ease, color var(--du-duration-normal, 0.2s) ease, opacity var(--du-duration-normal, 0.2s) ease"
+    ],
+    "keyframes": []
+  },
+  {
+    "tag": "du-filter-chip",
+    "styleSHA256": "5b4f57b6e1969d71c82dbc2d3ada38c324067dd2eeb27667e8f07f0086037fab",
+    "classSHA256": "5ecd35a91e72cc37ebc5d802658ab39f2e61ee5761aba7ed8d68a82e809bc52d",
+    "attributes": [
+      "name",
+      "readonly",
+      "test-id",
+      "selected",
+      "disabled",
+      "passive",
+      "value",
+      "classname"
+    ],
+    "states": [
+      "hover",
+      "focus",
+      "disabled",
+      "selected"
+    ],
+    "timings": [
+      "transition background-color var(--du-duration-normal, 0.2s) ease, border-color var(--du-duration-normal, 0.2s) ease, color var(--du-duration-normal, 0.2s) ease, opacity var(--du-duration-normal, 0.2s) ease"
+    ],
+    "keyframes": []
+  },
+  {
+    "tag": "du-chip-group",
+    "styleSHA256": "f87425d6cf80e8c158b5040f0b11266b63af4e924fcb60de7356db5346e976a7",
+    "classSHA256": "2e13d003b7bb999cf616b50201b655768189979ef6365e09381234f9233ef351",
+    "attributes": [
+      "multiple",
+      "readonly",
+      "passive",
+      "classname"
+    ],
+    "states": [],
+    "timings": [],
+    "keyframes": []
+  },
+  {
+    "tag": "du-toast",
+    "styleSHA256": "2dfb3735342c79cedbf281714c4c245a79dcdea0904f916b065dde8698a65d56",
+    "classSHA256": "59228627d759297961cd5cc6f4e4156276aa9e49958d6c2677955469659c58eb",
+    "attributes": [
+      "type",
+      "message",
+      "duration",
+      "closable",
+      "z-index",
+      "render-at",
+      "classname"
+    ],
+    "states": [
+      "focus"
+    ],
+    "timings": [],
+    "keyframes": []
+  },
+  {
+    "tag": "du-progress",
+    "styleSHA256": "69e9a167c0c5d7d270ffe0276e63d9d6c0e56f6054f9f89b4de78fe3a2e3e8f2",
+    "classSHA256": "f8dc800b293dec7f216ba64ef0d89f8034975f1e6347a8a1e6019ca6c677819e",
+    "attributes": [
+      "value",
+      "max",
+      "size",
+      "status",
+      "classname"
+    ],
+    "states": [],
+    "timings": [
+      "transition width var(--du-duration-normal, 200ms) ease"
+    ],
+    "keyframes": []
+  },
+  {
+    "tag": "du-slider",
+    "styleSHA256": "def04eae41a37ef6e1bd1c82d72446036187bcb03bb5c3d0e29ad52cce6c84f1",
+    "classSHA256": "9a6f11ecde7189c46131c3c11a47ed40e7fff9909a57ad00d7162cc67cd050f9",
+    "attributes": [
+      "name",
+      "readonly",
+      "test-id",
+      "value",
+      "min",
+      "max",
+      "step",
+      "disabled",
+      "passive",
+      "wheel",
+      "wheel-commit-delay",
+      "width",
+      "label",
+      "value-label",
+      "unit",
+      "show-value",
+      "markers",
+      "sub-markers",
+      "marker-labels",
+      "hide-covered-markers",
+      "help-info",
+      "classname"
+    ],
+    "states": [
+      "active",
+      "focus",
+      "disabled"
+    ],
+    "timings": [
+      "transition height var(--du-slider-press-duration) ease, left var(--du-slider-press-duration) ease, right var(--du-slider-press-duration) ease",
+      "transition transform var(--du-slider-press-duration) ease",
+      "transition transform var(--du-slider-press-duration) ease"
+    ],
+    "keyframes": []
+  },
+  {
+    "tag": "du-color-balls",
+    "styleSHA256": "d34ea2f15f76c49697afb0e02a6cca35b73fb59dd47b2d26a809c22ebccbb2ca",
+    "classSHA256": "ea0e784d5635925d9698d0fbd2bd155f7da4d7dab0c3633327b07a89aeadf6ee",
+    "attributes": [
+      "name",
+      "readonly",
+      "value",
+      "format",
+      "colors",
+      "selected-index",
+      "show-presets",
+      "disabled",
+      "passive",
+      "classname"
+    ],
+    "states": [
+      "hover",
+      "focus",
+      "disabled"
+    ],
+    "timings": [],
+    "keyframes": []
+  },
+  {
+    "tag": "du-tag",
+    "styleSHA256": "2ae17815ba2efb116806939512bc6f4e11b9c46afd6abd1833ced12a25e158f3",
+    "classSHA256": "51186e33189e117cc4005b9e3529bef8f819c81b75ac9aa4ef7bc49e2881aa34",
+    "attributes": [
+      "test-id",
+      "variant",
+      "size",
+      "appearance",
+      "icon",
+      "disabled",
+      "classname"
+    ],
+    "states": [
+      "hover",
+      "active",
+      "focus",
+      "disabled",
+      "appear"
+    ],
+    "timings": [
+      "transition background-color var(--du-duration-normal, 0.2s) ease, color var(--du-duration-normal, 0.2s) ease, opacity var(--du-duration-normal, 0.2s) ease",
+      "transition border-color var(--du-duration-normal, 0.2s) ease, border-width var(--du-duration-normal, 0.2s) ease"
+    ],
+    "keyframes": []
+  },
+  {
+    "tag": "du-button",
+    "styleSHA256": "27355f7e91c30ae3b19f6a832b665187255da06133e8710b8b79cccfc00f94a3",
+    "classSHA256": "2d3f5d941379a5fd2f2bddd501f32f634899de3c7d9f4047444c89a905c02124",
+    "attributes": [
+      "test-id",
+      "variant",
+      "size",
+      "icon",
+      "selected",
+      "disabled",
+      "loading",
+      "block",
+      "text-overflow",
+      "overflow-help-info",
+      "lines",
+      "type",
+      "classname"
+    ],
+    "states": [
+      "hover",
+      "active",
+      "focus",
+      "disabled",
+      "selected"
+    ],
+    "timings": [
+      "transition background-color var(--du-duration-normal, 0.2s) ease, border-color var(--du-duration-normal, 0.2s) ease, color var(--du-duration-normal, 0.2s) ease, opacity var(--du-duration-normal, 0.2s) ease, box-shadow var(--du-duration-normal, 0.2s) ease",
+      "transition opacity var(--du-duration-normal, 0.2s) ease"
+    ],
+    "keyframes": []
+  },
+  {
+    "tag": "du-input",
+    "styleSHA256": "73cac9927fa778e5989d0f2f05dd81256cda88c6b064b7b2d3a8f2b0a25fb5b0",
+    "classSHA256": "7e4387527035d65bbef5ec7a80b895c3fb8cbfac8b0f73d55cfe07dc101ee8ed",
+    "attributes": [
+      "name",
+      "readonly",
+      "test-ids",
+      "test-id",
+      "variant",
+      "value",
+      "placeholder",
+      "spellcheck",
+      "disabled",
+      "clearable",
+      "maxlength",
+      "rows",
+      "status",
+      "error",
+      "compact-field-message",
+      "type",
+      "min",
+      "max",
+      "block",
+      "align",
+      "passive",
+      "classname"
+    ],
+    "states": [
+      "hover",
+      "active",
+      "focus",
+      "disabled"
+    ],
+    "timings": [
+      "transition background-color var(--du-duration-normal, 0.2s) ease, border-color var(--du-duration-normal, 0.2s) ease, opacity var(--du-duration-normal, 0.2s) ease"
+    ],
+    "keyframes": []
+  },
+  {
+    "tag": "du-input-number",
+    "styleSHA256": "bc8d69ffe35d24ac5de0fc33dc8aa0922169edfa7cd01ce231fff9bb2f9d10d8",
+    "classSHA256": "c8195a31e363b39aa4b82e06ace2f2b77474b10d9fbbc350e9c07fd1b55f0b82",
+    "attributes": [
+      "name",
+      "readonly",
+      "test-id",
+      "test-ids",
+      "value",
+      "min",
+      "max",
+      "step",
+      "precision",
+      "step-strictly",
+      "disabled",
+      "passive",
+      "classname"
+    ],
+    "states": [
+      "focus",
+      "disabled"
+    ],
+    "timings": [],
+    "keyframes": []
+  },
+  {
+    "tag": "du-select",
+    "styleSHA256": "56d39443de3c3ceeb8bf7d24376d3519c7ec5e3eb7cfa8402ac4f0a5e3da6a21",
+    "classSHA256": "85e36b403afa1ba65c9aedb11641569e9c2a7a7efd3a82979af4a86aec8f6d82",
+    "attributes": [
+      "name",
+      "readonly",
+      "blur-enabled",
+      "test-ids",
+      "test-id",
+      "value",
+      "multiple",
+      "searchable",
+      "clearable",
+      "hide-tags-on-search",
+      "query",
+      "placeholder",
+      "disabled",
+      "open",
+      "render-at",
+      "status",
+      "error",
+      "compact-field-message",
+      "block",
+      "max-visible",
+      "max-tag-count",
+      "passive",
+      "classname"
+    ],
+    "states": [
+      "hover",
+      "active",
+      "focus",
+      "disabled",
+      "open"
+    ],
+    "timings": [
+      "transition background-color var(--du-duration-normal, 0.2s) ease, border-color var(--du-duration-normal, 0.2s) ease, opacity var(--du-duration-normal, 0.2s) ease"
+    ],
+    "keyframes": []
+  },
+  {
+    "tag": "du-text-selector",
+    "styleSHA256": "a6e6686f2bb88d69e5f81fad971b040f78a62236a49e34f72f499a1b273586ae",
+    "classSHA256": "19354df5924f2a3e4953e58198520a94d099ffce0aaed9066e7efbe2de8fd98a",
+    "attributes": [
+      "name",
+      "readonly",
+      "blur-enabled",
+      "test-id",
+      "value",
+      "multiple",
+      "open",
+      "render-at",
+      "disabled",
+      "placeholder",
+      "max-visible",
+      "passive",
+      "classname"
+    ],
+    "states": [
+      "focus",
+      "open"
+    ],
+    "timings": [],
+    "keyframes": []
+  },
+  {
+    "tag": "du-coachmark",
+    "styleSHA256": "869b546f25e0b91aa5481735bb863794f786604e2c044be6fce7e0e309783271",
+    "classSHA256": "8554e73867feaca1a6495ec3e9c3c7af0e0bf921311270d50f7887c98b78a768",
+    "attributes": [
+      "placement",
+      "tone",
+      "padding",
+      "trigger",
+      "track-reference",
+      "open",
+      "disabled",
+      "inline",
+      "block",
+      "hide-arrow",
+      "offset",
+      "width",
+      "content",
+      "coachmark-title",
+      "description",
+      "parent",
+      "z-index",
+      "render-at",
+      "show-delay",
+      "hide-delay",
+      "passive",
+      "classname",
+      "title"
+    ],
+    "states": [
+      "closing"
+    ],
+    "timings": [
+      "animation du-coachmark-appear var(--du-duration-normal, var(--du-duration, 0.3s)) ease",
+      "animation du-coachmark-exit var(--du-duration-normal, var(--du-duration, 0.3s)) ease forwards"
+    ],
+    "keyframes": [
+      "du-coachmark-appear",
+      "du-coachmark-exit"
+    ]
+  },
+  {
+    "tag": "du-menu",
+    "styleSHA256": "fabbd228d8b4a5081ed9fa5ff8942b8786a519ec9df61ae2548f7e0228c53d12",
+    "classSHA256": "20a17c807b3c96f2fa3ec19f3ddae4b5c9ef6db1602bed403d8b66e76023465a",
+    "attributes": [
+      "blur-enabled",
+      "max-visible",
+      "scrollable",
+      "list-role",
+      "multi-selectable",
+      "trigger",
+      "open",
+      "passive",
+      "disabled",
+      "placement",
+      "offset",
+      "hide-on-click",
+      "show-delay",
+      "hide-delay",
+      "overlay",
+      "parent",
+      "z-index",
+      "render-at",
+      "classname"
+    ],
+    "states": [
+      "disabled"
+    ],
+    "timings": [
+      "animation du-menu-enter 120ms ease-out"
+    ],
+    "keyframes": [
+      "du-menu-enter"
+    ]
+  },
+  {
+    "tag": "du-menu-item",
+    "styleSHA256": "454b014cc7422c8cbc07b57b350e9ba8b2cf26ac7169e737c8f2871bd331910d",
+    "classSHA256": "506479293a0e227e9356091e4f58b3f93e4f38928616f518f29ce2bb81f02195",
+    "attributes": [
+      "test-id",
+      "readonly",
+      "type",
+      "variant",
+      "value",
+      "icon",
+      "disabled",
+      "checked",
+      "selected",
+      "item-role",
+      "passive",
+      "classname"
+    ],
+    "states": [
+      "hover",
+      "active",
+      "focus",
+      "selected"
+    ],
+    "timings": [
+      "transition background-color var(--du-duration-normal, 0.2s) ease, color var(--du-duration-normal, 0.2s) ease"
+    ],
+    "keyframes": []
+  },
+  {
+    "tag": "du-device-card",
+    "styleSHA256": "2348e7662b932370d524051efca722570d8e8ff45fdb83cf6b5ba750f6407de0",
+    "classSHA256": "2920d64176165775ad60d89cad88a6b27840ae9c93c5d7adc51f86077140d7d8",
+    "attributes": [
+      "glow-mode",
+      "bg-mode",
+      "type",
+      "forced-hover",
+      "hover-glow",
+      "glow-effect-z-index",
+      "glow-effect-portal-target",
+      "delegate",
+      "hover-rotate",
+      "hover-scale",
+      "interaction-target",
+      "classname"
+    ],
+    "states": [
+      "hover"
+    ],
+    "timings": [
+      "transition transform 0.25s ease",
+      "transition width 0.25s ease, height 0.25s ease",
+      "transition box-shadow 280ms ease, transform 360ms cubic-bezier(0.2, 0.8, 0.2, 1)",
+      "transition box-shadow 100ms linear, transform 100ms linear",
+      "transition background 0.25s ease",
+      "transition opacity 0.25s ease",
+      "transition none",
+      "transition none",
+      "transition opacity 200ms ease"
+    ],
+    "keyframes": []
+  },
+  {
+    "tag": "du-performance-card",
+    "styleSHA256": "d32f69f777efeb16047baeb98de678820e476f7cafd76ffb852728ecc677d81c",
+    "classSHA256": "e77d6b4d92fb9e148ce60f5aab5d543003ec5c82e731159ce6a24238f8c844c7",
+    "attributes": [
+      "card-title",
+      "classname",
+      "title"
+    ],
+    "states": [],
+    "timings": [],
+    "keyframes": []
+  },
+  {
+    "tag": "du-performance-card-item",
+    "styleSHA256": "1c574a1c60b5821efdd72ea4f36b06eea3797645436b17b3d5c883ee9c30946c",
+    "classSHA256": "b2483ad2c46f7706e38616f7a84331fcca4533f38bdbaa3cc50135518b345347",
+    "attributes": [
+      "icon",
+      "item-title",
+      "help-info",
+      "description",
+      "classname",
+      "title"
+    ],
+    "states": [
+      "hover"
+    ],
+    "timings": [],
+    "keyframes": []
+  },
+  {
+    "tag": "du-cloud-card",
+    "styleSHA256": "148a03d4fa0793bd0fbe9744b8e06e6e2842dbbb4503d9087109ba99d05b1ed9",
+    "classSHA256": "aeb0198a8f6266e9af8e6767e323b0874b7dccbc44b5e2b120472cec999c8721",
+    "attributes": [
+      "icon",
+      "card-title",
+      "card-subtitle",
+      "description",
+      "bg",
+      "selected",
+      "tags",
+      "help-info",
+      "like-help-info",
+      "collect-help-info",
+      "delete-helper-info",
+      "like-num",
+      "collect-num",
+      "classname",
+      "title"
+    ],
+    "states": [
+      "hover",
+      "active",
+      "focus"
+    ],
+    "timings": [
+      "transition background-color var(--du-duration-normal, 0.2s) ease",
+      "transition opacity var(--du-duration-normal, 0.2s) ease",
+      "transition border-color var(--du-duration-normal, 0.2s) ease, border-width var(--du-duration-normal, 0.2s) ease"
+    ],
+    "keyframes": []
+  },
+  {
+    "tag": "du-brand-badge",
+    "styleSHA256": "80be429f40b1c25f8e1197552224a4d1ac5bb7698e22641b7b9d71518ec357cc",
+    "classSHA256": "8dd73665ec0ea1c9b7fe7f2dd31e4b0e8530ea66096231f7ad461525a613ad6d",
+    "attributes": [
+      "classname"
+    ],
+    "states": [],
+    "timings": [],
+    "keyframes": []
+  },
+  {
+    "tag": "du-css-page",
+    "styleSHA256": "3f16309c7ad188f3a760811d747893eaa85044c7c6be7d1cdb1e834edd548cf5",
+    "classSHA256": "adf342637f47f8f55711b283fab88ee299363ec70d9e3934fb0bc3fe414f10be",
+    "attributes": [
+      "theme",
+      "typography",
+      "radius",
+      "shadow",
+      "texture",
+      "gap",
+      "disabled-opacity",
+      "classname"
+    ],
+    "states": [],
+    "timings": [],
+    "keyframes": []
+  },
+  {
+    "tag": "du-css-config",
+    "styleSHA256": "999855b0b645bde7233819638833874927a383c1200d47d6d73f2941f1b7775c",
+    "classSHA256": "00aa8e74b6df2c91a08e0a0fd7dca84ed6d0d7f4f2824bfc94b33fb6cf0e35b9",
+    "attributes": [
+      "theme",
+      "typography",
+      "radius",
+      "shadow",
+      "texture",
+      "gap",
+      "disabled-opacity",
+      "isolated",
+      "classname"
+    ],
+    "states": [],
+    "timings": [],
+    "keyframes": []
+  },
+  {
+    "tag": "du-css-default-config",
+    "styleSHA256": "9d17dfd0ac2e251a1f0fa774b35cad0185de7f9cc71155ec25595b4860de1c65",
+    "classSHA256": "431b89509cb759e69c0d2d98ce5997306e88a0e6f4f8612866486a12232ba1b2",
+    "attributes": [
+      "theme",
+      "typography",
+      "radius",
+      "shadow",
+      "texture",
+      "gap",
+      "classname"
+    ],
+    "states": [],
+    "timings": [],
+    "keyframes": []
+  },
+  {
+    "tag": "du-design-demo-card",
+    "styleSHA256": "394fecf5ac058975499123d265d33d794af53254023d115fe247c8f1f8dd342e",
+    "classSHA256": "00a293bc9dd0763ecb71f17b4de7d9cc78236af0760951e8f91bab0b504a44fd",
+    "attributes": [
+      "heading",
+      "description",
+      "elevated",
+      "pill",
+      "classname"
+    ],
+    "states": [],
+    "timings": [],
+    "keyframes": []
+  }
+]

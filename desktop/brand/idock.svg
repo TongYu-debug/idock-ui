@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <title>idock</title>
+  <defs>
+    <linearGradient id="enamel" x1=".16" y1="0" x2=".8" y2="1">
+      <stop stop-color="#3d8aff"/><stop offset=".5" stop-color="#155dee"/><stop offset="1" stop-color="#0032a8"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#fff" stop-opacity=".56"/><stop offset="1" stop-color="#4688f5"/>
+    </linearGradient>
+    <linearGradient id="ink" x1=".5" y1="0" x2=".5" y2="1">
+      <stop stop-color="white"/><stop offset="1" stop-color="#e0f1ff"/>
+    </linearGradient>
+    <filter id="shadow" x="-25%" y="-25%" width="150%" height="160%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+  <rect x="104" y="123" width="816" height="816" rx="195" fill="#062456" fill-opacity=".25" filter="url(#shadow)"/>
+  <rect x="101" y="101" width="822" height="822" rx="192" fill="url(#enamel)" stroke="url(#edge)" stroke-width="6"/>
+  <g transform="translate(221 228) scale(24.25)">
+    <path d="M10 8Q10 7.4 10.6 7.4H13.4Q14 7.4 14 8V15Q14 16 13 16H11Q10 16 10 15ZM1.5 8Q1.5 7.4 2.1 7.4H4.9Q5.5 7.4 5.5 8V15Q5.5 18.5 9 18.5H15Q18.5 18.5 18.5 15V8Q18.5 7.4 19.1 7.4H21.9Q22.5 7.4 22.5 8V15Q22.5 22.5 15 22.5H9Q1.5 22.5 1.5 15Z" transform="translate(0 .26)" fill="#003696"/>
+    <path d="M10 8Q10 7.4 10.6 7.4H13.4Q14 7.4 14 8V15Q14 16 13 16H11Q10 16 10 15ZM1.5 8Q1.5 7.4 2.1 7.4H4.9Q5.5 7.4 5.5 8V15Q5.5 18.5 9 18.5H15Q18.5 18.5 18.5 15V8Q18.5 7.4 19.1 7.4H21.9Q22.5 7.4 22.5 8V15Q22.5 22.5 15 22.5H9Q1.5 22.5 1.5 15Z" fill="url(#ink)"/>
+    <path d="M12 1Q14.3 1 14.3 3.3Q14.3 5.6 12 5.6Q9.7 5.6 9.7 3.3Q9.7 1 12 1Z" fill="#81f6ed"/>
+  </g>
+</svg>

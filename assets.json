@@ -1,0 +1,171 @@
+{
+  "brand": "idock",
+  "version": "1.0.0",
+  "files": [
+    {
+      "file": "desktop/brand/idock.icns",
+      "bytes": 490871,
+      "sha256": "3157a82aa97d9bc5519ffb6f42ed52fbc22874167c153d80567c95a0cd58b0ca"
+    },
+    {
+      "file": "desktop/brand/idock.png",
+      "bytes": 90791,
+      "sha256": "564b070c015e22c3ce8a798bd5cd2a4945adc1708c93169ebcc42ddbb8c383b8"
+    },
+    {
+      "file": "desktop/brand/idock.svg",
+      "bytes": 1734,
+      "sha256": "adeb522c009cdc389d8b092fab6573be625910066ad2d90d7e8afd8b862b2aad"
+    },
+    {
+      "file": "desktop/brand/mark.svg",
+      "bytes": 414,
+      "sha256": "71dd48973aece660e8ef7f1aeb62dfe56a1f05abd349d5a56a40272479f7e419"
+    },
+    {
+      "file": "desktop/client-flip.js",
+      "bytes": 5783,
+      "sha256": "9fce28df01962e781c36288a1d5a3e3b9bd1ab337d55724f33bb6a786b399515"
+    },
+    {
+      "file": "desktop/client-layout.css",
+      "bytes": 27249,
+      "sha256": "96c9b7d2039a54b0488fe9b1d0a8e74debc4016cf2531e3c644f033a25c88d37"
+    },
+    {
+      "file": "desktop/client-route.css",
+      "bytes": 3048,
+      "sha256": "9bb893324e63b554d7d9e36df233eb5f3ba680135805017fb58cb02a12324b6e"
+    },
+    {
+      "file": "desktop/client-transition.js",
+      "bytes": 5534,
+      "sha256": "b03cb117b5033da890b9e35d87c4aa20f19a71c50a16446b9ea2063d90c718d0"
+    },
+    {
+      "file": "desktop/devices/headset-black.svg",
+      "bytes": 4188,
+      "sha256": "d5ffda33ef415dbf6541d231c160f1db7f171703f35b2dd296f44c7cfad1c010"
+    },
+    {
+      "file": "desktop/devices/headset.svg",
+      "bytes": 4182,
+      "sha256": "34d9258cccf4b17d7d03512afee9463705d9606116f6e91ec90c0c1d8e4d96d9"
+    },
+    {
+      "file": "desktop/devices/keyboard-black.svg",
+      "bytes": 41731,
+      "sha256": "45341a2b5e5da61737d9b8aa9f8552e05beb07bc5f401e6fe02441d7796ee397"
+    },
+    {
+      "file": "desktop/devices/keyboard.svg",
+      "bytes": 41731,
+      "sha256": "fa7db13aa6bc61b845517ec151d0faca623575d3641b114a6a449b46ce6a389e"
+    },
+    {
+      "file": "desktop/devices/mouse-red.svg",
+      "bytes": 3639,
+      "sha256": "6818431f97083aa4f49d7c11c8abfb3f8cf8d7d98e9dfdd8bf178184c3751afb"
+    },
+    {
+      "file": "desktop/devices/mouse.svg",
+      "bytes": 3639,
+      "sha256": "fcd35a3de586963f7d87851b052915ebee842c890924aadac1d3c1f413e2c4c9"
+    },
+    {
+      "file": "desktop/vendor/marked-LICENSE.txt",
+      "bytes": 2942,
+      "sha256": "8e3a3f82f59a60958f56ca08f445647c32a4733dc7ca6c2c46f6eb898471ab9c"
+    },
+    {
+      "file": "desktop/vendor/marked.umd.js",
+      "bytes": 42555,
+      "sha256": "022329ddddbed13364041d0a1e3720d189e453056ee4eae6df2b6199266a52cb"
+    },
+    {
+      "file": "desktop/vendor/purify-LICENSE-MPL.txt",
+      "bytes": 16726,
+      "sha256": "fab3dd6bdab226f1c08630b1dd917e11fcb4ec5e1e020e2c16f83a0a13863e85"
+    },
+    {
+      "file": "desktop/vendor/purify-LICENSE.txt",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "file": "desktop/vendor/purify.min.js",
+      "bytes": 29209,
+      "sha256": "c45ba939765574f96cbf35ee9b6d89f73756a17921814425e74b82f7c54603ce"
+    },
+    {
+      "file": "ui/fonts/MiSans-Bold.woff2",
+      "bytes": 5081104,
+      "sha256": "1c5a7515b61bc82baaa2e2c2fdae2032479fb9a99e09d4d021dc17314fc5939b"
+    },
+    {
+      "file": "ui/fonts/MiSans-Regular.woff2",
+      "bytes": 4858624,
+      "sha256": "d704c1a932c0bd7e8a071d276cd81c0ed0c9fecfa26ac234f4bed0559fe1cb2d"
+    },
+    {
+      "file": "ui/fonts/MiSans-Semibold.woff2",
+      "bytes": 5034212,
+      "sha256": "78227c6ec59566785c65ac0b5312328bfa2f879918f3d7403725785615a9a8f6"
+    },
+    {
+      "file": "ui/iconfont/iconfont.css",
+      "bytes": 27628,
+      "sha256": "46933d688de8aff15b583709337c726752ed7fc5c3f3a300e9f887c0f9b3ffdf"
+    },
+    {
+      "file": "ui/iconfont/iconfont.js",
+      "bytes": 537109,
+      "sha256": "a323f9ab8794278945fd0842058411ba6c27bb2012a2fd6f982fd1d4845369df"
+    },
+    {
+      "file": "ui/iconfont/iconfont.json",
+      "bytes": 70917,
+      "sha256": "9ccd1cb32e93b2bdd4677467895d0d091329ee99a92694446aa3bc2d93280fc5"
+    },
+    {
+      "file": "ui/iconfont/iconfont.svg",
+      "bytes": 480284,
+      "sha256": "9bb3c276518a104c87e160f8df706a82785d9c635f4a7e5b3b1a43d2ab420514"
+    },
+    {
+      "file": "ui/iconfont/iconfont.ttf",
+      "bytes": 123756,
+      "sha256": "74d1c3166f05797f9d7b393252d4af193c3abd373d79194c7becd57657474c6b"
+    },
+    {
+      "file": "ui/iconfont/iconfont.woff",
+      "bytes": 67760,
+      "sha256": "bdb4dfee598820b069ff93d30dfca36d16ec3f5a54a9858f5e30a9f352bed005"
+    },
+    {
+      "file": "ui/iconfont/iconfont.woff2",
+      "bytes": 52856,
+      "sha256": "f66e1ab5774bd7fda7ad5aa8dc45dfcb4ad9a1cc6b21b5984ea227f2e8038673"
+    },
+    {
+      "file": "ui/idock-ui.css",
+      "bytes": 13868,
+      "sha256": "eeb2b5402a74b67b445ba9e2da56d20321f7e2c88743521b64cdfcd7f884c906"
+    },
+    {
+      "file": "ui/idock-ui.global.js",
+      "bytes": 519440,
+      "sha256": "bd30b2183e8d61bef23e215991a59313a8ba62a1f85660cc7fe19dfd197394b0"
+    },
+    {
+      "file": "ui/react/idock-ui.react.js",
+      "bytes": 11599,
+      "sha256": "f1140c81bd3fb65073e2a97f7b2e35605ced704668468d2a66dde310bf2f3cb2"
+    },
+    {
+      "file": "ui/vue/idock-ui.vue.js",
+      "bytes": 36559,
+      "sha256": "794b8e8a31acae0710bcbf5f3c44172076aea85f8f83d23c385389bc6b9c31ac"
+    }
+  ]
+}

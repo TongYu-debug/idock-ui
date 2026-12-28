@@ -1,0 +1,14 @@
+.runtime/
+node_modules/
+.DS_Store
+*.log
+
+.env
+.env.*
+*.app/
+*.exe
+*.dmg
+*.zip
+dist/
+coverage/
+.npm/

@@ -1,0 +1,403 @@
+* {
+  box-sizing: border-box;
+}
+:root {
+  --hairline: var(--du-on-l-c7);
+  --dim: var(--du-on-l-c4);
+  --mono: ui-monospace, Consolas, 'SFMono-Regular', monospace;
+  background: var(--du-bg-b1);
+  color: var(--du-on-l-c2);
+  font: 14px/1.5 var(--du-font-family-base);
+  text-rendering: optimizeLegibility;
+}
+body {
+  margin: 0;
+  height: 100vh;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  user-select: none;
+}
+h1,
+h2,
+h3,
+p,
+pre {
+  margin: 0;
+}
+h1 {
+  font-size: 24px;
+  line-height: 32px;
+  font-weight: 600;
+}
+h2 {
+  font-size: 18px;
+  line-height: 26px;
+  font-weight: 600;
+}
+button {
+  border: 0;
+  cursor: pointer;
+  color: inherit;
+  font: inherit;
+  background: none;
+}
+#inventory-list button:not(:disabled):hover {
+  background: var(--du-state-hover);
+}
+#inventory-list button:not(:disabled):active {
+  background: var(--du-state-press);
+}
+:focus-visible {
+  outline: 2px solid var(--du-accent-blue);
+  outline-offset: 3px;
+}
+code,
+pre {
+  font-family: var(--mono);
+  font-size: 13px;
+  user-select: text;
+}
+::selection {
+  background: var(--du-accent-blue-soft);
+}
+*::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+*::-webkit-scrollbar-thumb {
+  background: var(--du-on-l-c6);
+  border-radius: 9px;
+}
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+.app-header {
+  white-space: nowrap;
+}
+.app-header du-action-icon,
+.app-header du-segmented-button {
+  -webkit-app-region: no-drag;
+}
+.app-header__right {
+  gap: 16px;
+}
+main {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+}
+.section-heading,
+.title-lockup {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.section-heading {
+  justify-content: space-between;
+  min-height: 44px;
+}
+.title-lockup code,
+.title-lockup #count {
+  color: var(--dim);
+  font-size: 15px;
+}
+.hint,
+.empty,
+.subtle {
+  color: var(--dim);
+  font-size: 13px;
+}
+.hint {
+  margin-top: 12px;
+  line-height: 22px;
+  user-select: text;
+}
+.empty {
+  padding: 16px;
+}
+.components {
+  display: grid;
+  grid-template-columns: 320px minmax(0, 1fr);
+  overflow: hidden;
+}
+aside {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  padding: 6px 14px 12px 20px;
+}
+.searchbox {
+  width: 100%;
+  max-width: 320px;
+  min-width: 0;
+}
+.searchbox du-input {
+  width: 100%;
+}
+aside .searchbox {
+  padding: 0 10px 10px 4px;
+}
+#library-list {
+  overflow: auto;
+  min-height: 0;
+  flex: 1;
+  padding: 0 8px 20px 0;
+}
+#library-list h3 {
+  font-size: 12px;
+  line-height: 18px;
+  color: var(--dim);
+  font-weight: 400;
+  margin: 20px 0 7px 14px;
+}
+#library-list h3:first-of-type {
+  margin-top: 8px;
+}
+#library-list small {
+  font-size: 11px;
+  color: var(--dim);
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  font-family: var(--mono);
+  font-weight: 400;
+}
+#detail {
+  min-width: 0;
+  overflow: auto;
+  background: transparent;
+  padding: 24px 32px 48px;
+}
+.detail-inner {
+  max-width: 1050px;
+  margin: auto;
+}
+#stage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  border-radius: var(--du-radius-round-corner-l);
+  margin-top: 20px;
+  padding: 36px 28px;
+  min-height: 214px;
+  background: var(--du-bg-b1);
+}
+#stage[data-example='DeviceCard'] {
+  padding-block: 24px;
+}
+#stage .device-card-shell {
+  width: min(380px, 100%);
+}
+#stage du-performance-card,
+#stage > du-card,
+#stage > du-card-group {
+  width: min(530px, 100%);
+}
+#stage > du-select,
+#stage > du-input,
+#stage > du-capsule-choice,
+#stage > du-capsule-layout {
+  width: 300px;
+}
+#stage du-performance-card-item > du-switch {
+  margin-bottom: 10px;
+}
+#stage du-scroll-area p {
+  margin: 0 10px 12px;
+}
+.header-logo-action[data-v-5f65d114] {
+  gap: 5px;
+  align-items: center;
+  justify-content: center;
+}
+.idock-wordmark {
+  font: 600 23px/24px var(--du-font-family-base);
+  letter-spacing: -1px;
+}
+.header-logo-action du-icon {
+  color: var(--du-accent-blue);
+}
+#stage du-popper-mutually-exclusive {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+#stage du-floating-panel {
+  width: 420px;
+}
+#stage[data-example='CssConfig'] du-css-config {
+  border-radius: 16px;
+}
+.code-box {
+  background: var(--du-bg-b2);
+  border-radius: 16px;
+  margin-top: 24px;
+  padding: 16px 20px;
+}
+.code-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.code-box pre {
+  overflow: auto;
+  max-height: 225px;
+  line-height: 1.8;
+  margin-top: 12px;
+  padding-bottom: 4px;
+  user-select: text;
+  white-space: pre;
+}
+.meta-block {
+  margin-top: 30px;
+  user-select: text;
+}
+.meta-block h2 {
+  margin-bottom: 16px;
+}
+.row {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  min-height: 34px;
+  margin-block: 6px;
+}
+.row b {
+  flex: 0 0 80px;
+  font-weight: 400;
+  color: var(--dim);
+}
+.pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+.pills code {
+  background: var(--du-fill-p1);
+  padding: 4px 8px;
+  border-radius: 6px;
+}
+output {
+  font: 13px var(--mono);
+  word-break: break-all;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 24px;
+  text-align: left;
+  font-size: 13px;
+}
+th,
+td {
+  border-bottom: 1px solid var(--hairline);
+  padding: 11px 8px;
+}
+th {
+  font-weight: 600;
+}
+td {
+  font-family: var(--mono);
+  overflow-wrap: anywhere;
+}
+.inventory {
+  padding: 20px 36px 48px;
+  max-width: 1640px;
+  margin: auto;
+}
+#inventory-list {
+  margin-top: 24px;
+  display: grid;
+  gap: 10px;
+  grid-template-columns: repeat(auto-fill, minmax(122px, 1fr));
+}
+#inventory-list button {
+  display: flex;
+  min-width: 0;
+  background: var(--du-bg-b2);
+  border-radius: 14px;
+}
+.icons #inventory-list button {
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  padding: 14px 10px;
+  height: 110px;
+}
+.icons #inventory-list button span {
+  font: 11px/16px var(--mono);
+  color: var(--dim);
+  max-width: 100%;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.tokens #inventory-list {
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+}
+.tokens #inventory-list button {
+  align-items: center;
+  gap: 14px;
+  text-align: left;
+  padding: 16px 18px;
+}
+.tokens #inventory-list button div {
+  min-width: 0;
+}
+.tokens #inventory-list i {
+  flex: 0 0 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  font-style: normal;
+  font-size: 16px;
+  border: 1px solid var(--hairline);
+  border-radius: 12px;
+}
+.tokens #inventory-list code,
+.tokens #inventory-list small {
+  display: block;
+  max-width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  user-select: none;
+}
+.tokens #inventory-list small {
+  color: var(--dim);
+  margin-top: 4px;
+  font-size: 12px;
+}
+.motion {
+  user-select: text;
+  margin-top: 16px;
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--dim);
+  overflow-wrap: anywhere;
+}
+.motion summary {
+  cursor: pointer;
+  user-select: none;
+  font-size: 14px;
+  color: var(--du-on-l-c2);
+}
+.motion summary span {
+  color: var(--dim);
+  font-size: 12px;
+  margin-inline-start: 16px;
+}
+.motion p,
+.motion .timing {
+  margin-top: 8px;
+}
+.motion .timing {
+  display: block;
+  background: var(--du-bg-b2);
+  padding: 8px 12px;
+  border-radius: 8px;
+}
